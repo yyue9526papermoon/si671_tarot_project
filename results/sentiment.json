@@ -1,0 +1,501 @@
+{
+  "valence_counts": {
+    "positive": 38,
+    "neutral": 26,
+    "negative": 14
+  },
+  "borderline_count": 8,
+  "groups": [
+    {
+      "negative_count": 0,
+      "readings": 3169,
+      "closing_readings": 2232,
+      "paired_readings": 2141,
+      "card_mean": 0.4903982134516581,
+      "closing_mean": 0.6291677720691266,
+      "gap_mean": 0.13876955861746848,
+      "gap_ci": [
+        0.12472341932091016,
+        0.15276834040502396
+      ],
+      "positive_closing_share": 0.9305555555555556,
+      "closing_ci": [
+        0.6171691857433389,
+        0.6400568716888945
+      ],
+      "card_ci": [
+        0.4814686251107842,
+        0.500193661118926
+      ],
+      "all_final_gap_mean": 0.13246589776911416,
+      "raw_gap_mean": 0.13208334501011987
+    },
+    {
+      "negative_count": 1,
+      "readings": 2116,
+      "closing_readings": 1351,
+      "paired_readings": 1274,
+      "card_mean": 0.2796290227629514,
+      "closing_mean": 0.5288199372056515,
+      "gap_mean": 0.24919091444270014,
+      "gap_ci": [
+        0.22699267318496283,
+        0.2718750736350574
+      ],
+      "positive_closing_share": 0.8630643967431533,
+      "closing_ci": [
+        0.510264374451199,
+        0.546476011797685
+      ],
+      "card_ci": [
+        0.26491224755703685,
+        0.2941615191978853
+      ],
+      "all_final_gap_mean": 0.21060763037436653,
+      "raw_gap_mean": 0.2808908882783883
+    },
+    {
+      "negative_count": 2,
+      "readings": 458,
+      "closing_readings": 316,
+      "paired_readings": 286,
+      "card_mean": 0.038539335664335664,
+      "closing_mean": 0.4156244755244755,
+      "gap_mean": 0.37708513986013986,
+      "gap_ci": [
+        0.3199036781103286,
+        0.4327353873355263
+      ],
+      "positive_closing_share": 0.7879746835443038,
+      "closing_ci": [
+        0.36704135692652423,
+        0.4595985322299652
+      ],
+      "card_ci": [
+        0.003372780928614641,
+        0.07451290180745458
+      ],
+      "all_final_gap_mean": 0.31825151869158885,
+      "raw_gap_mean": 0.4466412587412588
+    },
+    {
+      "negative_count": 3,
+      "readings": 26,
+      "closing_readings": 21,
+      "paired_readings": 19,
+      "card_mean": -0.08357280701754385,
+      "closing_mean": 0.4595105263157895,
+      "gap_mean": 0.5430833333333333,
+      "gap_ci": [
+        0.3455558114035088,
+        0.7395031578947366
+      ],
+      "positive_closing_share": 0.8095238095238095,
+      "closing_ci": [
+        0.28308,
+        0.6110698684210526
+      ],
+      "card_ci": [
+        -0.21948315789473685,
+        0.0619844736842104
+      ],
+      "all_final_gap_mean": 0.4934416666666667,
+      "raw_gap_mean": 0.603588596491228
+    }
+  ],
+  "sensitivity": [
+    {
+      "negative_count": 0,
+      "readings": 2120,
+      "closing_readings": 1517,
+      "paired_readings": 1463,
+      "card_mean": 0.5333929710640237,
+      "closing_mean": 0.6482171565276829,
+      "gap_mean": 0.11482418546365913,
+      "gap_ci": [
+        0.09847035773920636,
+        0.13098616523290266
+      ],
+      "positive_closing_share": 0.94067237969677,
+      "closing_ci": [
+        0.6352267888470009,
+        0.6613561300079923
+      ],
+      "card_ci": [
+        0.5221757084912153,
+        0.5439341375885178
+      ],
+      "all_final_gap_mean": 0.11155734914488545,
+      "raw_gap_mean": 0.1088825415812258
+    },
+    {
+      "negative_count": 1,
+      "readings": 2537,
+      "closing_readings": 1658,
+      "paired_readings": 1572,
+      "card_mean": 0.3513609732824427,
+      "closing_mean": 0.5622772264631043,
+      "gap_mean": 0.21091625318066157,
+      "gap_ci": [
+        0.19160399382906249,
+        0.22924275529110621
+      ],
+      "positive_closing_share": 0.8920386007237636,
+      "closing_ci": [
+        0.5469279047619048,
+        0.5777701578351309
+      ],
+      "card_ci": [
+        0.33854832239475036,
+        0.3639084020677922
+      ],
+      "all_final_gap_mean": 0.18384467224262208,
+      "raw_gap_mean": 0.2265482241306192
+    },
+    {
+      "negative_count": 2,
+      "readings": 988,
+      "closing_readings": 662,
+      "paired_readings": 613,
+      "card_mean": 0.14378858075040785,
+      "closing_mean": 0.4641006525285481,
+      "gap_mean": 0.3203120717781403,
+      "gap_ci": [
+        0.2850649039145828,
+        0.35637866220549413
+      ],
+      "positive_closing_share": 0.8141993957703928,
+      "closing_ci": [
+        0.43499220528021837,
+        0.49284707114055304
+      ],
+      "card_ci": [
+        0.12125841464078857,
+        0.16707976130086014
+      ],
+      "all_final_gap_mean": 0.2773533901313454,
+      "raw_gap_mean": 0.3646246601413812
+    },
+    {
+      "negative_count": 3,
+      "readings": 124,
+      "closing_readings": 83,
+      "paired_readings": 72,
+      "card_mean": -0.07238125,
+      "closing_mean": 0.4392902777777778,
+      "gap_mean": 0.5116715277777778,
+      "gap_ci": [
+        0.41522194444444444,
+        0.6105959536384977
+      ],
+      "positive_closing_share": 0.7710843373493976,
+      "closing_ci": [
+        0.3527802225156495,
+        0.5164380413732393
+      ],
+      "card_ci": [
+        -0.14827681016464078,
+        0.004772249662357546
+      ],
+      "all_final_gap_mean": 0.3867047197640118,
+      "raw_gap_mean": 0.5681824074074073
+    }
+  ],
+  "contrast": {
+    "phrases_tested": 588,
+    "significant_fdr_05": 156,
+    "n_negative_2_or_3": 337,
+    "n_negative_0": 2232,
+    "leading": [
+      {
+        "phrase": "move",
+        "n_negative_2_or_3": 66,
+        "n_negative_0": 97,
+        "support_negative_2_or_3": 0.19584569732937684,
+        "support_negative_0": 0.04345878136200717,
+        "support_difference": 0.15238691596736967,
+        "p_value": 8.395554921033538e-20,
+        "q_value": 4.93658629356772e-17
+      },
+      {
+        "phrase": "break",
+        "n_negative_2_or_3": 26,
+        "n_negative_0": 12,
+        "support_negative_2_or_3": 0.0771513353115727,
+        "support_negative_0": 0.005376344086021506,
+        "support_difference": 0.0717749912255512,
+        "p_value": 2.9421694541144653e-15,
+        "q_value": 8.649978195096528e-13
+      },
+      {
+        "phrase": "difficult",
+        "n_negative_2_or_3": 28,
+        "n_negative_0": 19,
+        "support_negative_2_or_3": 0.0830860534124629,
+        "support_negative_0": 0.008512544802867384,
+        "support_difference": 0.07457350860959552,
+        "p_value": 4.722364402987544e-14,
+        "q_value": 9.255834229855585e-12
+      },
+      {
+        "phrase": "forward",
+        "n_negative_2_or_3": 61,
+        "n_negative_0": 123,
+        "support_negative_2_or_3": 0.18100890207715134,
+        "support_negative_0": 0.05510752688172043,
+        "support_difference": 0.1259013751954309,
+        "p_value": 1.9085343403778125e-13,
+        "q_value": 2.8055454803553844e-11
+      },
+      {
+        "phrase": "from",
+        "n_negative_2_or_3": 35,
+        "n_negative_0": 39,
+        "support_negative_2_or_3": 0.10385756676557864,
+        "support_negative_0": 0.01747311827956989,
+        "support_difference": 0.08638444848600875,
+        "p_value": 3.391233646285873e-13,
+        "q_value": 3.9880907680321864e-11
+      },
+      {
+        "phrase": "move forward",
+        "n_negative_2_or_3": 49,
+        "n_negative_0": 86,
+        "support_negative_2_or_3": 0.14540059347181009,
+        "support_negative_0": 0.03853046594982079,
+        "support_difference": 0.1068701275219893,
+        "p_value": 1.3789008532211467e-12,
+        "q_value": 1.3513228361567237e-10
+      },
+      {
+        "phrase": "to move",
+        "n_negative_2_or_3": 37,
+        "n_negative_0": 54,
+        "support_negative_2_or_3": 0.10979228486646884,
+        "support_negative_0": 0.024193548387096774,
+        "support_difference": 0.08559873647937208,
+        "p_value": 2.0623331284545655e-11,
+        "q_value": 1.732359827901835e-09
+      },
+      {
+        "phrase": "may",
+        "n_negative_2_or_3": 49,
+        "n_negative_0": 96,
+        "support_negative_2_or_3": 0.14540059347181009,
+        "support_negative_0": 0.043010752688172046,
+        "support_difference": 0.10238984078363804,
+        "p_value": 2.9584092856472086e-11,
+        "q_value": 2.174430824950698e-09
+      },
+      {
+        "phrase": "success",
+        "n_negative_2_or_3": 10,
+        "n_negative_0": 311,
+        "support_negative_2_or_3": 0.02967359050445104,
+        "support_negative_0": 0.139336917562724,
+        "support_difference": -0.10966332705827297,
+        "p_value": 1.4553869160464442e-10,
+        "q_value": 9.307269664249568e-09
+      },
+      {
+        "phrase": "step",
+        "n_negative_2_or_3": 35,
+        "n_negative_0": 53,
+        "support_negative_2_or_3": 0.10385756676557864,
+        "support_negative_0": 0.023745519713261647,
+        "support_difference": 0.08011204705231699,
+        "p_value": 1.5828689905186343e-10,
+        "q_value": 9.307269664249568e-09
+      },
+      {
+        "phrase": "cards",
+        "n_negative_2_or_3": 12,
+        "n_negative_0": 330,
+        "support_negative_2_or_3": 0.03560830860534125,
+        "support_negative_0": 0.1478494623655914,
+        "support_difference": -0.11224115376025015,
+        "p_value": 2.6779339599797406e-10,
+        "q_value": 1.4314774258800796e-08
+      },
+      {
+        "phrase": "back and",
+        "n_negative_2_or_3": 27,
+        "n_negative_0": 31,
+        "support_negative_2_or_3": 0.08011869436201781,
+        "support_negative_0": 0.013888888888888888,
+        "support_difference": 0.06622980547312893,
+        "p_value": 3.213358476955415e-10,
+        "q_value": 1.5745456537081535e-08
+      }
+    ],
+    "high_enriched": [
+      {
+        "phrase": "move",
+        "n_negative_2_or_3": 66,
+        "n_negative_0": 97,
+        "support_negative_2_or_3": 0.19584569732937684,
+        "support_negative_0": 0.04345878136200717,
+        "support_difference": 0.15238691596736967,
+        "p_value": 8.395554921033538e-20,
+        "q_value": 4.93658629356772e-17
+      },
+      {
+        "phrase": "break",
+        "n_negative_2_or_3": 26,
+        "n_negative_0": 12,
+        "support_negative_2_or_3": 0.0771513353115727,
+        "support_negative_0": 0.005376344086021506,
+        "support_difference": 0.0717749912255512,
+        "p_value": 2.9421694541144653e-15,
+        "q_value": 8.649978195096528e-13
+      },
+      {
+        "phrase": "difficult",
+        "n_negative_2_or_3": 28,
+        "n_negative_0": 19,
+        "support_negative_2_or_3": 0.0830860534124629,
+        "support_negative_0": 0.008512544802867384,
+        "support_difference": 0.07457350860959552,
+        "p_value": 4.722364402987544e-14,
+        "q_value": 9.255834229855585e-12
+      },
+      {
+        "phrase": "forward",
+        "n_negative_2_or_3": 61,
+        "n_negative_0": 123,
+        "support_negative_2_or_3": 0.18100890207715134,
+        "support_negative_0": 0.05510752688172043,
+        "support_difference": 0.1259013751954309,
+        "p_value": 1.9085343403778125e-13,
+        "q_value": 2.8055454803553844e-11
+      },
+      {
+        "phrase": "from",
+        "n_negative_2_or_3": 35,
+        "n_negative_0": 39,
+        "support_negative_2_or_3": 0.10385756676557864,
+        "support_negative_0": 0.01747311827956989,
+        "support_difference": 0.08638444848600875,
+        "p_value": 3.391233646285873e-13,
+        "q_value": 3.9880907680321864e-11
+      },
+      {
+        "phrase": "move forward",
+        "n_negative_2_or_3": 49,
+        "n_negative_0": 86,
+        "support_negative_2_or_3": 0.14540059347181009,
+        "support_negative_0": 0.03853046594982079,
+        "support_difference": 0.1068701275219893,
+        "p_value": 1.3789008532211467e-12,
+        "q_value": 1.3513228361567237e-10
+      },
+      {
+        "phrase": "to move",
+        "n_negative_2_or_3": 37,
+        "n_negative_0": 54,
+        "support_negative_2_or_3": 0.10979228486646884,
+        "support_negative_0": 0.024193548387096774,
+        "support_difference": 0.08559873647937208,
+        "p_value": 2.0623331284545655e-11,
+        "q_value": 1.732359827901835e-09
+      },
+      {
+        "phrase": "may",
+        "n_negative_2_or_3": 49,
+        "n_negative_0": 96,
+        "support_negative_2_or_3": 0.14540059347181009,
+        "support_negative_0": 0.043010752688172046,
+        "support_difference": 0.10238984078363804,
+        "p_value": 2.9584092856472086e-11,
+        "q_value": 2.174430824950698e-09
+      }
+    ],
+    "zero_enriched": [
+      {
+        "phrase": "success",
+        "n_negative_2_or_3": 10,
+        "n_negative_0": 311,
+        "support_negative_2_or_3": 0.02967359050445104,
+        "support_negative_0": 0.139336917562724,
+        "support_difference": -0.10966332705827297,
+        "p_value": 1.4553869160464442e-10,
+        "q_value": 9.307269664249568e-09
+      },
+      {
+        "phrase": "cards",
+        "n_negative_2_or_3": 12,
+        "n_negative_0": 330,
+        "support_negative_2_or_3": 0.03560830860534125,
+        "support_negative_0": 0.1478494623655914,
+        "support_difference": -0.11224115376025015,
+        "p_value": 2.6779339599797406e-10,
+        "q_value": 1.4314774258800796e-08
+      },
+      {
+        "phrase": "your",
+        "n_negative_2_or_3": 151,
+        "n_negative_0": 1384,
+        "support_negative_2_or_3": 0.44807121661721067,
+        "support_negative_0": 0.6200716845878136,
+        "support_difference": -0.17200046797060292,
+        "p_value": 2.9938948219084523e-09,
+        "q_value": 1.1002563470513562e-07
+      },
+      {
+        "phrase": "have the",
+        "n_negative_2_or_3": 12,
+        "n_negative_0": 305,
+        "support_negative_2_or_3": 0.03560830860534125,
+        "support_negative_0": 0.13664874551971326,
+        "support_difference": -0.101040436914372,
+        "p_value": 4.4002654462188655e-09,
+        "q_value": 1.4388673062541694e-07
+      },
+      {
+        "phrase": "combination",
+        "n_negative_2_or_3": 4,
+        "n_negative_0": 197,
+        "support_negative_2_or_3": 0.011869436201780416,
+        "support_negative_0": 0.08826164874551971,
+        "support_difference": -0.07639221254373929,
+        "p_value": 1.3173669009267486e-08,
+        "q_value": 4.0769038828680435e-07
+      },
+      {
+        "phrase": "you have the",
+        "n_negative_2_or_3": 11,
+        "n_negative_0": 282,
+        "support_negative_2_or_3": 0.032640949554896145,
+        "support_negative_0": 0.12634408602150538,
+        "support_difference": -0.09370313646660923,
+        "p_value": 2.0067265346833243e-08,
+        "q_value": 5.899776011968974e-07
+      },
+      {
+        "phrase": "great",
+        "n_negative_2_or_3": 3,
+        "n_negative_0": 171,
+        "support_negative_2_or_3": 0.008902077151335312,
+        "support_negative_0": 0.07661290322580645,
+        "support_difference": -0.06771082607447114,
+        "p_value": 7.377828568444155e-08,
+        "q_value": 1.9718923628387106e-06
+      },
+      {
+        "phrase": "these cards",
+        "n_negative_2_or_3": 5,
+        "n_negative_0": 196,
+        "support_negative_2_or_3": 0.01483679525222552,
+        "support_negative_0": 0.08781362007168458,
+        "support_difference": -0.07297682481945907,
+        "p_value": 9.455629648118928e-08,
+        "q_value": 2.3166292637891373e-06
+      }
+    ]
+  },
+  "robustness": {
+    "raw_text_paired_gap": 0.2096379077060932,
+    "masked_all_final_paired_gap": 0.17691026066918056,
+    "masked_closing_advice_paired_gap": 0.19697306003584228
+  }
+}

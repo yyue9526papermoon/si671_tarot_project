@@ -1,0 +1,1586 @@
+{
+  "seed": 671,
+  "rq2_overlap": {
+    "pair_totals": {
+      "0": 14766776,
+      "1": 1821398,
+      "2": 49397,
+      "3": 225
+    },
+    "sample_counts": {
+      "0": 8000,
+      "1": 8000,
+      "2": 8000,
+      "3": 225
+    },
+    "unique_readings_per_stratum": {
+      "0": 5437,
+      "1": 5407,
+      "2": 5403,
+      "3": 441
+    },
+    "metrics": [
+      {
+        "variant": "full",
+        "scope": "whole",
+        "metric": "tfidf_cosine",
+        "shared_cards": 0,
+        "n_pairs": 8000,
+        "mean": 0.02423788234591484,
+        "median": 0.019882934167981148,
+        "q10": 0.005385997937992215,
+        "q90": 0.04833963438868523
+      },
+      {
+        "variant": "full",
+        "scope": "whole",
+        "metric": "tfidf_cosine",
+        "shared_cards": 1,
+        "n_pairs": 8000,
+        "mean": 0.04627853259444237,
+        "median": 0.0412380900233984,
+        "q10": 0.015294367447495464,
+        "q90": 0.0833223804831505
+      },
+      {
+        "variant": "full",
+        "scope": "whole",
+        "metric": "tfidf_cosine",
+        "shared_cards": 2,
+        "n_pairs": 8000,
+        "mean": 0.06823079288005829,
+        "median": 0.06261039897799492,
+        "q10": 0.027221463434398175,
+        "q90": 0.11563829556107522
+      },
+      {
+        "variant": "full",
+        "scope": "whole",
+        "metric": "tfidf_cosine",
+        "shared_cards": 3,
+        "n_pairs": 225,
+        "mean": 0.09629253298044205,
+        "median": 0.09313719719648361,
+        "q10": 0.04609581530094147,
+        "q90": 0.1529070407152176
+      },
+      {
+        "variant": "full",
+        "scope": "whole",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 0,
+        "n_pairs": 8000,
+        "mean": 0.03998981108782047,
+        "median": 0.03759398496240601,
+        "q10": 0.014925373134328358,
+        "q90": 0.06862745098039216
+      },
+      {
+        "variant": "full",
+        "scope": "whole",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 1,
+        "n_pairs": 8000,
+        "mean": 0.06068773473761917,
+        "median": 0.058823529411764705,
+        "q10": 0.028037383177570093,
+        "q90": 0.09615384615384616
+      },
+      {
+        "variant": "full",
+        "scope": "whole",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 2,
+        "n_pairs": 8000,
+        "mean": 0.0827193638588059,
+        "median": 0.0807266210492017,
+        "q10": 0.043010752688172046,
+        "q90": 0.125
+      },
+      {
+        "variant": "full",
+        "scope": "whole",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 3,
+        "n_pairs": 225,
+        "mean": 0.11092398103602405,
+        "median": 0.10852713178294573,
+        "q10": 0.061146769362430464,
+        "q90": 0.16006493506493505
+      },
+      {
+        "variant": "full",
+        "scope": "whole",
+        "metric": "lsa_cosine",
+        "shared_cards": 0,
+        "n_pairs": 8000,
+        "mean": 0.1693570613861084,
+        "median": 0.15631338953971863,
+        "q10": 0.041437552869319924,
+        "q90": 0.3135736852884293
+      },
+      {
+        "variant": "full",
+        "scope": "whole",
+        "metric": "lsa_cosine",
+        "shared_cards": 1,
+        "n_pairs": 8000,
+        "mean": 0.2764112651348114,
+        "median": 0.2660191208124161,
+        "q10": 0.1212201699614525,
+        "q90": 0.44683067500591284
+      },
+      {
+        "variant": "full",
+        "scope": "whole",
+        "metric": "lsa_cosine",
+        "shared_cards": 2,
+        "n_pairs": 8000,
+        "mean": 0.3845762312412262,
+        "median": 0.38364221155643463,
+        "q10": 0.2063114032149315,
+        "q90": 0.565373194217682
+      },
+      {
+        "variant": "full",
+        "scope": "whole",
+        "metric": "lsa_cosine",
+        "shared_cards": 3,
+        "n_pairs": 225,
+        "mean": 0.5107396245002747,
+        "median": 0.5141380429267883,
+        "q10": 0.33646665811538695,
+        "q90": 0.6906103134155274
+      },
+      {
+        "variant": "full",
+        "scope": "card",
+        "metric": "tfidf_cosine",
+        "shared_cards": 0,
+        "n_pairs": 7466,
+        "mean": 0.020423442125320435,
+        "median": 0.0157954478636384,
+        "q10": 0.0027165530482307076,
+        "q90": 0.043716100975871086
+      },
+      {
+        "variant": "full",
+        "scope": "card",
+        "metric": "tfidf_cosine",
+        "shared_cards": 1,
+        "n_pairs": 7446,
+        "mean": 0.044515762478113174,
+        "median": 0.03957005403935909,
+        "q10": 0.012094426900148392,
+        "q90": 0.08293677493929863
+      },
+      {
+        "variant": "full",
+        "scope": "card",
+        "metric": "tfidf_cosine",
+        "shared_cards": 2,
+        "n_pairs": 7478,
+        "mean": 0.06834863126277924,
+        "median": 0.062314096838235855,
+        "q10": 0.025767097994685174,
+        "q90": 0.11723870411515237
+      },
+      {
+        "variant": "full",
+        "scope": "card",
+        "metric": "tfidf_cosine",
+        "shared_cards": 3,
+        "n_pairs": 208,
+        "mean": 0.10084711760282516,
+        "median": 0.09404204040765762,
+        "q10": 0.049563711136579515,
+        "q90": 0.16566595733165743
+      },
+      {
+        "variant": "full",
+        "scope": "card",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 0,
+        "n_pairs": 7466,
+        "mean": 0.03661598097497713,
+        "median": 0.033707865168539325,
+        "q10": 0.011111111111111112,
+        "q90": 0.06741573033707865
+      },
+      {
+        "variant": "full",
+        "scope": "card",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 1,
+        "n_pairs": 7446,
+        "mean": 0.06081404602338668,
+        "median": 0.058823529411764705,
+        "q10": 0.025,
+        "q90": 0.0989010989010989
+      },
+      {
+        "variant": "full",
+        "scope": "card",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 2,
+        "n_pairs": 7478,
+        "mean": 0.08603468137011261,
+        "median": 0.08333333333333333,
+        "q10": 0.043478260869565216,
+        "q90": 0.13157894736842105
+      },
+      {
+        "variant": "full",
+        "scope": "card",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 3,
+        "n_pairs": 208,
+        "mean": 0.12107447637018219,
+        "median": 0.11695219673943077,
+        "q10": 0.07203098106712565,
+        "q90": 0.17496493688639556
+      },
+      {
+        "variant": "full",
+        "scope": "card",
+        "metric": "lsa_cosine",
+        "shared_cards": 0,
+        "n_pairs": 7466,
+        "mean": 0.14301039278507233,
+        "median": 0.12971433997154236,
+        "q10": 0.016387123614549637,
+        "q90": 0.28727805614471436
+      },
+      {
+        "variant": "full",
+        "scope": "card",
+        "metric": "lsa_cosine",
+        "shared_cards": 1,
+        "n_pairs": 7446,
+        "mean": 0.26255249977111816,
+        "median": 0.2539101094007492,
+        "q10": 0.09461440518498421,
+        "q90": 0.444606751203537
+      },
+      {
+        "variant": "full",
+        "scope": "card",
+        "metric": "lsa_cosine",
+        "shared_cards": 2,
+        "n_pairs": 7478,
+        "mean": 0.3828716278076172,
+        "median": 0.38453008234500885,
+        "q10": 0.1921751692891121,
+        "q90": 0.571146434545517
+      },
+      {
+        "variant": "full",
+        "scope": "card",
+        "metric": "lsa_cosine",
+        "shared_cards": 3,
+        "n_pairs": 208,
+        "mean": 0.5247393846511841,
+        "median": 0.513108879327774,
+        "q10": 0.3318341612815857,
+        "q90": 0.7102630794048309
+      },
+      {
+        "variant": "full",
+        "scope": "advice",
+        "metric": "tfidf_cosine",
+        "shared_cards": 0,
+        "n_pairs": 5393,
+        "mean": 0.011991135776042938,
+        "median": 0.0,
+        "q10": 0.0,
+        "q90": 0.03591846525669098
+      },
+      {
+        "variant": "full",
+        "scope": "advice",
+        "metric": "tfidf_cosine",
+        "shared_cards": 1,
+        "n_pairs": 5453,
+        "mean": 0.015736615285277367,
+        "median": 0.0,
+        "q10": 0.0,
+        "q90": 0.04527039527893067
+      },
+      {
+        "variant": "full",
+        "scope": "advice",
+        "metric": "tfidf_cosine",
+        "shared_cards": 2,
+        "n_pairs": 5388,
+        "mean": 0.02030659094452858,
+        "median": 0.0075100986286997795,
+        "q10": 0.0,
+        "q90": 0.05639153830707075
+      },
+      {
+        "variant": "full",
+        "scope": "advice",
+        "metric": "tfidf_cosine",
+        "shared_cards": 3,
+        "n_pairs": 151,
+        "mean": 0.023268185555934906,
+        "median": 0.009719152003526688,
+        "q10": 0.0,
+        "q90": 0.07216665148735046
+      },
+      {
+        "variant": "full",
+        "scope": "advice",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 0,
+        "n_pairs": 5393,
+        "mean": 0.015703796163941807,
+        "median": 0.0,
+        "q10": 0.0,
+        "q90": 0.045454545454545456
+      },
+      {
+        "variant": "full",
+        "scope": "advice",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 1,
+        "n_pairs": 5453,
+        "mean": 0.01871552923456548,
+        "median": 0.0,
+        "q10": 0.0,
+        "q90": 0.05263157894736842
+      },
+      {
+        "variant": "full",
+        "scope": "advice",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 2,
+        "n_pairs": 5388,
+        "mean": 0.023090975720904752,
+        "median": 0.015873015873015872,
+        "q10": 0.0,
+        "q90": 0.061050273768043846
+      },
+      {
+        "variant": "full",
+        "scope": "advice",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 3,
+        "n_pairs": 151,
+        "mean": 0.025971249855870522,
+        "median": 0.018518518518518517,
+        "q10": 0.0,
+        "q90": 0.06976744186046512
+      },
+      {
+        "variant": "full",
+        "scope": "advice",
+        "metric": "lsa_cosine",
+        "shared_cards": 0,
+        "n_pairs": 5393,
+        "mean": 0.0825919434428215,
+        "median": 0.0486115887761116,
+        "q10": -0.03187191933393478,
+        "q90": 0.24664258956909182
+      },
+      {
+        "variant": "full",
+        "scope": "advice",
+        "metric": "lsa_cosine",
+        "shared_cards": 1,
+        "n_pairs": 5453,
+        "mean": 0.09961295872926712,
+        "median": 0.06010671332478523,
+        "q10": -0.029319098591804503,
+        "q90": 0.29031866788864136
+      },
+      {
+        "variant": "full",
+        "scope": "advice",
+        "metric": "lsa_cosine",
+        "shared_cards": 2,
+        "n_pairs": 5388,
+        "mean": 0.1262986660003662,
+        "median": 0.08268653228878975,
+        "q10": -0.022077086567878722,
+        "q90": 0.342952597141266
+      },
+      {
+        "variant": "full",
+        "scope": "advice",
+        "metric": "lsa_cosine",
+        "shared_cards": 3,
+        "n_pairs": 151,
+        "mean": 0.1387135088443756,
+        "median": 0.10280817002058029,
+        "q10": -0.013461597263813019,
+        "q90": 0.34118252992630005
+      },
+      {
+        "variant": "masked",
+        "scope": "whole",
+        "metric": "tfidf_cosine",
+        "shared_cards": 0,
+        "n_pairs": 8000,
+        "mean": 0.022221267223358154,
+        "median": 0.017420506104826927,
+        "q10": 0.0037120542256161575,
+        "q90": 0.04691177345812322
+      },
+      {
+        "variant": "masked",
+        "scope": "whole",
+        "metric": "tfidf_cosine",
+        "shared_cards": 1,
+        "n_pairs": 8000,
+        "mean": 0.033331070095300674,
+        "median": 0.026423698291182518,
+        "q10": 0.006533893756568433,
+        "q90": 0.06903034746646881
+      },
+      {
+        "variant": "masked",
+        "scope": "whole",
+        "metric": "tfidf_cosine",
+        "shared_cards": 2,
+        "n_pairs": 8000,
+        "mean": 0.044563841074705124,
+        "median": 0.03647921234369278,
+        "q10": 0.011169912014156581,
+        "q90": 0.08855179473757745
+      },
+      {
+        "variant": "masked",
+        "scope": "whole",
+        "metric": "tfidf_cosine",
+        "shared_cards": 3,
+        "n_pairs": 225,
+        "mean": 0.05808849632740021,
+        "median": 0.050980210304260254,
+        "q10": 0.017390607297420504,
+        "q90": 0.1081906959414482
+      },
+      {
+        "variant": "masked",
+        "scope": "whole",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 0,
+        "n_pairs": 8000,
+        "mean": 0.03593820694402859,
+        "median": 0.03296703296703297,
+        "q10": 0.010869565217391304,
+        "q90": 0.06451612903225806
+      },
+      {
+        "variant": "masked",
+        "scope": "whole",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 1,
+        "n_pairs": 8000,
+        "mean": 0.04580861249156504,
+        "median": 0.0425531914893617,
+        "q10": 0.01468456947996592,
+        "q90": 0.08003571428571442
+      },
+      {
+        "variant": "masked",
+        "scope": "whole",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 2,
+        "n_pairs": 8000,
+        "mean": 0.0559285321349322,
+        "median": 0.05194805194805195,
+        "q10": 0.02197802197802198,
+        "q90": 0.09473684210526316
+      },
+      {
+        "variant": "masked",
+        "scope": "whole",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 3,
+        "n_pairs": 225,
+        "mean": 0.0683222842685434,
+        "median": 0.06097560975609756,
+        "q10": 0.03151595744680851,
+        "q90": 0.11374999999999999
+      },
+      {
+        "variant": "masked",
+        "scope": "whole",
+        "metric": "lsa_cosine",
+        "shared_cards": 0,
+        "n_pairs": 8000,
+        "mean": 0.16253770887851715,
+        "median": 0.14735057204961777,
+        "q10": 0.032118909060955055,
+        "q90": 0.3135429501533509
+      },
+      {
+        "variant": "masked",
+        "scope": "whole",
+        "metric": "lsa_cosine",
+        "shared_cards": 1,
+        "n_pairs": 8000,
+        "mean": 0.22412621974945068,
+        "median": 0.20928645133972168,
+        "q10": 0.0698717586696148,
+        "q90": 0.40216025710105896
+      },
+      {
+        "variant": "masked",
+        "scope": "whole",
+        "metric": "lsa_cosine",
+        "shared_cards": 2,
+        "n_pairs": 8000,
+        "mean": 0.2873430550098419,
+        "median": 0.2758118808269501,
+        "q10": 0.10826486721634866,
+        "q90": 0.4809579402208328
+      },
+      {
+        "variant": "masked",
+        "scope": "whole",
+        "metric": "lsa_cosine",
+        "shared_cards": 3,
+        "n_pairs": 225,
+        "mean": 0.35792219638824463,
+        "median": 0.3427770733833313,
+        "q10": 0.16650428473949433,
+        "q90": 0.5641696691513061
+      },
+      {
+        "variant": "masked",
+        "scope": "card",
+        "metric": "tfidf_cosine",
+        "shared_cards": 0,
+        "n_pairs": 7466,
+        "mean": 0.01744244247674942,
+        "median": 0.012177981436252594,
+        "q10": 0.0,
+        "q90": 0.04066813737154007
+      },
+      {
+        "variant": "masked",
+        "scope": "card",
+        "metric": "tfidf_cosine",
+        "shared_cards": 1,
+        "n_pairs": 7446,
+        "mean": 0.026843735948204994,
+        "median": 0.019543633796274662,
+        "q10": 0.0014227550709620118,
+        "q90": 0.061151184141635895
+      },
+      {
+        "variant": "masked",
+        "scope": "card",
+        "metric": "tfidf_cosine",
+        "shared_cards": 2,
+        "n_pairs": 7478,
+        "mean": 0.03635311871767044,
+        "median": 0.027184195816516876,
+        "q10": 0.0036756278248503806,
+        "q90": 0.07949864417314531
+      },
+      {
+        "variant": "masked",
+        "scope": "card",
+        "metric": "tfidf_cosine",
+        "shared_cards": 3,
+        "n_pairs": 208,
+        "mean": 0.05065956339240074,
+        "median": 0.04023873433470726,
+        "q10": 0.009212976135313512,
+        "q90": 0.10798276066780098
+      },
+      {
+        "variant": "masked",
+        "scope": "card",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 0,
+        "n_pairs": 7466,
+        "mean": 0.0299598321505206,
+        "median": 0.02702702702702703,
+        "q10": 0.0,
+        "q90": 0.06060606060606061
+      },
+      {
+        "variant": "masked",
+        "scope": "card",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 1,
+        "n_pairs": 7446,
+        "mean": 0.03883714063047312,
+        "median": 0.034482758620689655,
+        "q10": 0.009307359307359308,
+        "q90": 0.07575757575757576
+      },
+      {
+        "variant": "masked",
+        "scope": "card",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 2,
+        "n_pairs": 7478,
+        "mean": 0.04744460778408842,
+        "median": 0.04285714285714286,
+        "q10": 0.0136986301369863,
+        "q90": 0.08955223880597014
+      },
+      {
+        "variant": "masked",
+        "scope": "card",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 3,
+        "n_pairs": 208,
+        "mean": 0.06108753201134989,
+        "median": 0.05525030525030525,
+        "q10": 0.02070578231292517,
+        "q90": 0.11864406779661017
+      },
+      {
+        "variant": "masked",
+        "scope": "card",
+        "metric": "lsa_cosine",
+        "shared_cards": 0,
+        "n_pairs": 7466,
+        "mean": 0.1339321881532669,
+        "median": 0.11634265258908272,
+        "q10": 0.004297301173210144,
+        "q90": 0.2908531725406647
+      },
+      {
+        "variant": "masked",
+        "scope": "card",
+        "metric": "lsa_cosine",
+        "shared_cards": 1,
+        "n_pairs": 7446,
+        "mean": 0.18651653826236725,
+        "median": 0.16705255210399628,
+        "q10": 0.028651215136051178,
+        "q90": 0.3707492798566818
+      },
+      {
+        "variant": "masked",
+        "scope": "card",
+        "metric": "lsa_cosine",
+        "shared_cards": 2,
+        "n_pairs": 7478,
+        "mean": 0.23881658911705017,
+        "median": 0.22357656806707382,
+        "q10": 0.06071438044309616,
+        "q90": 0.4400972753763199
+      },
+      {
+        "variant": "masked",
+        "scope": "card",
+        "metric": "lsa_cosine",
+        "shared_cards": 3,
+        "n_pairs": 208,
+        "mean": 0.306689977645874,
+        "median": 0.28791218996047974,
+        "q10": 0.08443931862711906,
+        "q90": 0.5439546227455141
+      },
+      {
+        "variant": "masked",
+        "scope": "advice",
+        "metric": "tfidf_cosine",
+        "shared_cards": 0,
+        "n_pairs": 5393,
+        "mean": 0.011937988921999931,
+        "median": 0.0,
+        "q10": 0.0,
+        "q90": 0.03593177050352097
+      },
+      {
+        "variant": "masked",
+        "scope": "advice",
+        "metric": "tfidf_cosine",
+        "shared_cards": 1,
+        "n_pairs": 5453,
+        "mean": 0.015586885623633862,
+        "median": 0.0,
+        "q10": 0.0,
+        "q90": 0.045077757537364975
+      },
+      {
+        "variant": "masked",
+        "scope": "advice",
+        "metric": "tfidf_cosine",
+        "shared_cards": 2,
+        "n_pairs": 5388,
+        "mean": 0.020015913993120193,
+        "median": 0.007055076537653804,
+        "q10": 0.0,
+        "q90": 0.05576831921935083
+      },
+      {
+        "variant": "masked",
+        "scope": "advice",
+        "metric": "tfidf_cosine",
+        "shared_cards": 3,
+        "n_pairs": 151,
+        "mean": 0.022999757900834084,
+        "median": 0.009327867068350315,
+        "q10": 0.0,
+        "q90": 0.07169939577579498
+      },
+      {
+        "variant": "masked",
+        "scope": "advice",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 0,
+        "n_pairs": 5393,
+        "mean": 0.015678236796160108,
+        "median": 0.0,
+        "q10": 0.0,
+        "q90": 0.045454545454545456
+      },
+      {
+        "variant": "masked",
+        "scope": "advice",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 1,
+        "n_pairs": 5453,
+        "mean": 0.01861445041059301,
+        "median": 0.0,
+        "q10": 0.0,
+        "q90": 0.05263157894736842
+      },
+      {
+        "variant": "masked",
+        "scope": "advice",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 2,
+        "n_pairs": 5388,
+        "mean": 0.022856456068397243,
+        "median": 0.015384615384615385,
+        "q10": 0.0,
+        "q90": 0.06060606060606061
+      },
+      {
+        "variant": "masked",
+        "scope": "advice",
+        "metric": "tfidf_term_jaccard",
+        "shared_cards": 3,
+        "n_pairs": 151,
+        "mean": 0.025717221402398918,
+        "median": 0.017543859649122806,
+        "q10": 0.0,
+        "q90": 0.07142857142857142
+      },
+      {
+        "variant": "masked",
+        "scope": "advice",
+        "metric": "lsa_cosine",
+        "shared_cards": 0,
+        "n_pairs": 5393,
+        "mean": 0.08247324079275131,
+        "median": 0.048441432416439056,
+        "q10": -0.03082243949174881,
+        "q90": 0.24850611090660096
+      },
+      {
+        "variant": "masked",
+        "scope": "advice",
+        "metric": "lsa_cosine",
+        "shared_cards": 1,
+        "n_pairs": 5453,
+        "mean": 0.09927703440189362,
+        "median": 0.05852951109409332,
+        "q10": -0.0286578893661499,
+        "q90": 0.29117341637611394
+      },
+      {
+        "variant": "masked",
+        "scope": "advice",
+        "metric": "lsa_cosine",
+        "shared_cards": 2,
+        "n_pairs": 5388,
+        "mean": 0.12473481148481369,
+        "median": 0.08183107897639275,
+        "q10": -0.023017010651528835,
+        "q90": 0.3392558962106705
+      },
+      {
+        "variant": "masked",
+        "scope": "advice",
+        "metric": "lsa_cosine",
+        "shared_cards": 3,
+        "n_pairs": 151,
+        "mean": 0.13645973801612854,
+        "median": 0.09676063060760498,
+        "q10": -0.013288309797644615,
+        "q90": 0.34573304653167725
+      }
+    ]
+  },
+  "rq2_cluster": [
+    {
+      "scope": "whole",
+      "n_readings": 5769,
+      "k": 5,
+      "class_names": [
+        "Cups",
+        "Major",
+        "Pentacles",
+        "Swords",
+        "Wands"
+      ],
+      "cluster_sizes": [
+        889,
+        611,
+        1518,
+        1519,
+        1232
+      ],
+      "target": "first_drawn_card_suit_or_major",
+      "nmi": 0.03393701538653546,
+      "purity": 0.3248396602530768,
+      "adjusted_rand": 0.025257266758270794,
+      "permutations": 499,
+      "nmi_null_mean": 0.0008830237638573394,
+      "nmi_null_q95": 0.001408186340411286,
+      "nmi_permutation_p": 0.002,
+      "purity_null_mean": 0.28358467672040216,
+      "purity_null_q95": 0.28358467672040216
+    },
+    {
+      "scope": "card",
+      "n_readings": 5569,
+      "k": 5,
+      "class_names": [
+        "Cups",
+        "Major",
+        "Pentacles",
+        "Swords",
+        "Wands"
+      ],
+      "cluster_sizes": [
+        490,
+        681,
+        1013,
+        1597,
+        1788
+      ],
+      "target": "first_drawn_card_suit_or_major",
+      "nmi": 0.026052344359197666,
+      "purity": 0.3178308493445861,
+      "adjusted_rand": 0.0184931115837699,
+      "permutations": 499,
+      "nmi_null_mean": 0.000943181377018195,
+      "nmi_null_q95": 0.0015676115615894522,
+      "nmi_permutation_p": 0.002,
+      "purity_null_mean": 0.28963907344226975,
+      "purity_null_q95": 0.2896390734422697
+    },
+    {
+      "scope": "advice",
+      "n_readings": 4722,
+      "k": 5,
+      "class_names": [
+        "Cups",
+        "Major",
+        "Pentacles",
+        "Swords",
+        "Wands"
+      ],
+      "cluster_sizes": [
+        977,
+        517,
+        336,
+        2299,
+        593
+      ],
+      "target": "first_drawn_card_suit_or_major",
+      "nmi": 0.009355919280986152,
+      "purity": 0.3026260059296908,
+      "adjusted_rand": 0.0015293803369114912,
+      "permutations": 499,
+      "nmi_null_mean": 0.001170974969331873,
+      "nmi_null_q95": 0.001967729371639305,
+      "nmi_permutation_p": 0.002,
+      "purity_null_mean": 0.28971241933252356,
+      "purity_null_q95": 0.289707750952986
+    }
+  ],
+  "rq3_grounding": {
+    "grounding_metrics": [
+      {
+        "role": "all",
+        "first_suit": "all",
+        "n_sentences": 22137,
+        "n_readings": 5769,
+        "lexical_generic": 0.7043863215431179,
+        "keyword_drawn": 0.29561367845688213,
+        "keyword_control": 0.05608540000903465,
+        "tfidf_drawn": 0.03626154363155365,
+        "tfidf_control": 0.007032197434455156,
+        "tfidf_delta": 0.029229341074824333,
+        "lsa_drawn": 0.29999077320098877,
+        "lsa_control": 0.1589427888393402,
+        "lsa_delta": 0.14104798436164856
+      },
+      {
+        "role": "all",
+        "first_suit": "Major",
+        "n_sentences": 6416,
+        "n_readings": 1636,
+        "lexical_generic": 0.6650561097256857,
+        "keyword_drawn": 0.3349438902743142,
+        "keyword_control": 0.061647638715710724,
+        "tfidf_drawn": 0.040501564741134644,
+        "tfidf_control": 0.006953682750463486,
+        "tfidf_delta": 0.03354787826538086,
+        "lsa_drawn": 0.2982357442378998,
+        "lsa_control": 0.1484370082616806,
+        "lsa_delta": 0.14979873597621918
+      },
+      {
+        "role": "all",
+        "first_suit": "Cups",
+        "n_sentences": 3982,
+        "n_readings": 1035,
+        "lexical_generic": 0.6858362631843294,
+        "keyword_drawn": 0.3141637368156705,
+        "keyword_control": 0.04716536916122552,
+        "tfidf_drawn": 0.0388517752289772,
+        "tfidf_control": 0.0070304363034665585,
+        "tfidf_delta": 0.03182134032249451,
+        "lsa_drawn": 0.3204951584339142,
+        "lsa_control": 0.16597577929496765,
+        "lsa_delta": 0.15451937913894653
+      },
+      {
+        "role": "all",
+        "first_suit": "Pentacles",
+        "n_sentences": 3969,
+        "n_readings": 1054,
+        "lexical_generic": 0.7510707986898463,
+        "keyword_drawn": 0.2489292013101537,
+        "keyword_control": 0.06238977072310405,
+        "tfidf_drawn": 0.033360403031110764,
+        "tfidf_control": 0.007658520247787237,
+        "tfidf_delta": 0.02570188231766224,
+        "lsa_drawn": 0.2955095171928406,
+        "lsa_control": 0.16551566123962402,
+        "lsa_delta": 0.12999384105205536
+      },
+      {
+        "role": "all",
+        "first_suit": "Swords",
+        "n_sentences": 3718,
+        "n_readings": 989,
+        "lexical_generic": 0.7522861753630984,
+        "keyword_drawn": 0.24771382463690156,
+        "keyword_control": 0.04240350995158688,
+        "tfidf_drawn": 0.031204134225845337,
+        "tfidf_control": 0.006639201659709215,
+        "tfidf_delta": 0.02456493303179741,
+        "lsa_drawn": 0.29122641682624817,
+        "lsa_control": 0.1637454479932785,
+        "lsa_delta": 0.12748098373413086
+      },
+      {
+        "role": "all",
+        "first_suit": "Wands",
+        "n_sentences": 4052,
+        "n_readings": 1055,
+        "lexical_generic": 0.6952122408687068,
+        "keyword_drawn": 0.3047877591312932,
+        "keyword_control": 0.06242287759131293,
+        "tfidf_drawn": 0.03448459133505821,
+        "tfidf_control": 0.006905362010002136,
+        "tfidf_delta": 0.027579229325056076,
+        "lsa_drawn": 0.2950509488582611,
+        "lsa_control": 0.15782125294208527,
+        "lsa_delta": 0.13722965121269226
+      },
+      {
+        "role": "card",
+        "first_suit": "all",
+        "n_sentences": 14655,
+        "n_readings": 5569,
+        "lexical_generic": 0.6584783350392358,
+        "keyword_drawn": 0.34152166496076425,
+        "keyword_control": 0.05726287956328898,
+        "tfidf_drawn": 0.04272675886750221,
+        "tfidf_control": 0.0072943102568387985,
+        "tfidf_delta": 0.035432446748018265,
+        "lsa_drawn": 0.3279164731502533,
+        "lsa_control": 0.16633878648281097,
+        "lsa_delta": 0.16157768666744232
+      },
+      {
+        "role": "card",
+        "first_suit": "Major",
+        "n_sentences": 4364,
+        "n_readings": 1613,
+        "lexical_generic": 0.6170944087992667,
+        "keyword_drawn": 0.38290559120073325,
+        "keyword_control": 0.06288668652612282,
+        "tfidf_drawn": 0.047943368554115295,
+        "tfidf_control": 0.007123648654669523,
+        "tfidf_delta": 0.040819719433784485,
+        "lsa_drawn": 0.3267638087272644,
+        "lsa_control": 0.15656334161758423,
+        "lsa_delta": 0.17020048201084137
+      },
+      {
+        "role": "card",
+        "first_suit": "Cups",
+        "n_sentences": 2620,
+        "n_readings": 1004,
+        "lexical_generic": 0.6385496183206106,
+        "keyword_drawn": 0.3614503816793893,
+        "keyword_control": 0.04778148854961832,
+        "tfidf_drawn": 0.046359531581401825,
+        "tfidf_control": 0.007237039040774107,
+        "tfidf_delta": 0.03912249207496643,
+        "lsa_drawn": 0.35180988907814026,
+        "lsa_control": 0.1736309975385666,
+        "lsa_delta": 0.17817887663841248
+      },
+      {
+        "role": "card",
+        "first_suit": "Pentacles",
+        "n_sentences": 2658,
+        "n_readings": 1021,
+        "lexical_generic": 0.7065462753950339,
+        "keyword_drawn": 0.29345372460496616,
+        "keyword_control": 0.06467503762227239,
+        "tfidf_drawn": 0.03836139291524887,
+        "tfidf_control": 0.008115710690617561,
+        "tfidf_delta": 0.03024568036198616,
+        "lsa_drawn": 0.32515209913253784,
+        "lsa_control": 0.1738780289888382,
+        "lsa_delta": 0.15127407014369965
+      },
+      {
+        "role": "card",
+        "first_suit": "Swords",
+        "n_sentences": 2421,
+        "n_readings": 948,
+        "lexical_generic": 0.7087980173482032,
+        "keyword_drawn": 0.29120198265179675,
+        "keyword_control": 0.043912639405204464,
+        "tfidf_drawn": 0.03637171909213066,
+        "tfidf_control": 0.006970861926674843,
+        "tfidf_delta": 0.029400857165455818,
+        "lsa_drawn": 0.31363534927368164,
+        "lsa_control": 0.17054279148578644,
+        "lsa_delta": 0.143092542886734
+      },
+      {
+        "role": "card",
+        "first_suit": "Wands",
+        "n_sentences": 2592,
+        "n_readings": 983,
+        "lexical_generic": 0.6520061728395061,
+        "keyword_drawn": 0.3479938271604938,
+        "keyword_control": 0.06224681712962963,
+        "tfidf_drawn": 0.04068414121866226,
+        "tfidf_control": 0.007099326699972153,
+        "tfidf_delta": 0.03358481824398041,
+        "lsa_drawn": 0.32187920808792114,
+        "lsa_control": 0.1637682318687439,
+        "lsa_delta": 0.15811100602149963
+      },
+      {
+        "role": "advice",
+        "first_suit": "all",
+        "n_sentences": 7482,
+        "n_readings": 4722,
+        "lexical_generic": 0.7943063352044908,
+        "keyword_drawn": 0.2056936647955092,
+        "keyword_control": 0.05377906976744186,
+        "tfidf_drawn": 0.023598119616508484,
+        "tfidf_control": 0.006518798414617777,
+        "tfidf_delta": 0.017079317942261696,
+        "lsa_drawn": 0.24529270827770233,
+        "lsa_control": 0.14445625245571136,
+        "lsa_delta": 0.10083647072315216
+      },
+      {
+        "role": "advice",
+        "first_suit": "Major",
+        "n_sentences": 2052,
+        "n_readings": 1368,
+        "lexical_generic": 0.767056530214425,
+        "keyword_drawn": 0.23294346978557504,
+        "keyword_control": 0.05901254873294347,
+        "tfidf_drawn": 0.0246750321239233,
+        "tfidf_control": 0.006592215970158577,
+        "tfidf_delta": 0.018082818016409874,
+        "lsa_drawn": 0.23756495118141174,
+        "lsa_control": 0.13115470111370087,
+        "lsa_delta": 0.10641024261713028
+      },
+      {
+        "role": "advice",
+        "first_suit": "Cups",
+        "n_sentences": 1362,
+        "n_readings": 863,
+        "lexical_generic": 0.7767988252569751,
+        "keyword_drawn": 0.22320117474302498,
+        "keyword_control": 0.04598017621145375,
+        "tfidf_drawn": 0.024409545585513115,
+        "tfidf_control": 0.006633005104959011,
+        "tfidf_delta": 0.01777653954923153,
+        "lsa_drawn": 0.260256826877594,
+        "lsa_control": 0.15124987065792084,
+        "lsa_delta": 0.10900694876909256
+      },
+      {
+        "role": "advice",
+        "first_suit": "Pentacles",
+        "n_sentences": 1311,
+        "n_readings": 835,
+        "lexical_generic": 0.8413424866514111,
+        "keyword_drawn": 0.15865751334858885,
+        "keyword_control": 0.05775648360030511,
+        "tfidf_drawn": 0.023221097886562347,
+        "tfidf_control": 0.006731586065143347,
+        "tfidf_delta": 0.016489511355757713,
+        "lsa_drawn": 0.23541033267974854,
+        "lsa_control": 0.1485612988471985,
+        "lsa_delta": 0.08684904873371124
+      },
+      {
+        "role": "advice",
+        "first_suit": "Swords",
+        "n_sentences": 1297,
+        "n_readings": 787,
+        "lexical_generic": 0.8334618350038551,
+        "keyword_drawn": 0.16653816499614496,
+        "keyword_control": 0.03958654587509638,
+        "tfidf_drawn": 0.021558234468102455,
+        "tfidf_control": 0.006020116154104471,
+        "tfidf_delta": 0.015538119710981846,
+        "lsa_drawn": 0.2493976205587387,
+        "lsa_control": 0.1510574221611023,
+        "lsa_delta": 0.09834019839763641
+      },
+      {
+        "role": "advice",
+        "first_suit": "Wands",
+        "n_sentences": 1460,
+        "n_readings": 869,
+        "lexical_generic": 0.7719178082191781,
+        "keyword_drawn": 0.22808219178082192,
+        "keyword_control": 0.06273544520547945,
+        "tfidf_drawn": 0.02347826212644577,
+        "tfidf_control": 0.006561007350683212,
+        "tfidf_delta": 0.01691725291311741,
+        "lsa_drawn": 0.2474214881658554,
+        "lsa_control": 0.14726336300373077,
+        "lsa_delta": 0.10015814006328583
+      }
+    ],
+    "generic_ratio": [
+      {
+        "group_field": "all",
+        "group": "all",
+        "n_readings": 5769,
+        "n_with_sentences": 5769,
+        "n_sentences": 22137,
+        "mean_card_generic_ratio": 0.6572095528820255,
+        "mean_advice_generic_ratio": 0.7945397430467316,
+        "mean": 0.6991324732354374,
+        "median": 0.75,
+        "q10": 0.3333333333333333,
+        "q90": 1.0
+      },
+      {
+        "group_field": "first_card_suit",
+        "group": "Cups",
+        "n_readings": 1035,
+        "n_with_sentences": 1035,
+        "n_sentences": 3982,
+        "mean_card_generic_ratio": 0.6390272244355909,
+        "mean_advice_generic_ratio": 0.7779644650444187,
+        "mean": 0.6823694501955371,
+        "median": 0.6666666666666666,
+        "q10": 0.3333333333333333,
+        "q90": 1.0
+      },
+      {
+        "group_field": "first_card_suit",
+        "group": "Major",
+        "n_readings": 1636,
+        "n_with_sentences": 1636,
+        "n_sentences": 6416,
+        "mean_card_generic_ratio": 0.6138665013432527,
+        "mean_advice_generic_ratio": 0.7632066276803119,
+        "mean": 0.6586753405518687,
+        "median": 0.6666666666666666,
+        "q10": 0.3333333333333333,
+        "q90": 1.0
+      },
+      {
+        "group_field": "first_card_suit",
+        "group": "Pentacles",
+        "n_readings": 1054,
+        "n_with_sentences": 1054,
+        "n_sentences": 3969,
+        "mean_card_generic_ratio": 0.7033953640222004,
+        "mean_advice_generic_ratio": 0.8457085828343313,
+        "mean": 0.7438714195355561,
+        "median": 0.75,
+        "q10": 0.4,
+        "q90": 1.0
+      },
+      {
+        "group_field": "first_card_suit",
+        "group": "Swords",
+        "n_readings": 989,
+        "n_with_sentences": 989,
+        "n_sentences": 3718,
+        "mean_card_generic_ratio": 0.7077180028129396,
+        "mean_advice_generic_ratio": 0.8353028377806014,
+        "mean": 0.7439428956618036,
+        "median": 0.75,
+        "q10": 0.3333333333333333,
+        "q90": 1.0
+      },
+      {
+        "group_field": "first_card_suit",
+        "group": "Wands",
+        "n_readings": 1055,
+        "n_with_sentences": 1055,
+        "n_sentences": 4052,
+        "mean_card_generic_ratio": 0.6502204136995593,
+        "mean_advice_generic_ratio": 0.7742424242424242,
+        "mean": 0.691611374407583,
+        "median": 0.75,
+        "q10": 0.3333333333333333,
+        "q90": 1.0
+      },
+      {
+        "group_field": "contains_major",
+        "group": "False",
+        "n_readings": 2089,
+        "n_with_sentences": 2089,
+        "n_sentences": 7878,
+        "mean_card_generic_ratio": 0.7268160741885626,
+        "mean_advice_generic_ratio": 0.8436840007969715,
+        "mean": 0.7590154779001117,
+        "median": 0.75,
+        "q10": 0.4,
+        "q90": 1.0
+      },
+      {
+        "group_field": "contains_major",
+        "group": "True",
+        "n_readings": 3680,
+        "n_with_sentences": 3680,
+        "n_sentences": 14259,
+        "mean_card_generic_ratio": 0.6199696802646086,
+        "mean_advice_generic_ratio": 0.7675740680004371,
+        "mean": 0.6651391045548654,
+        "median": 0.6666666666666666,
+        "q10": 0.3333333333333333,
+        "q90": 1.0
+      }
+    ],
+    "suit_prediction": [
+      {
+        "scope": "whole",
+        "n_readings": 5769,
+        "n_combinations": 5547,
+        "target": "first_drawn_card_suit_or_major",
+        "labels": [
+          "Major",
+          "Cups",
+          "Pentacles",
+          "Swords",
+          "Wands"
+        ],
+        "accuracy": 0.5127405096203849,
+        "majority_accuracy": 0.28358467672040216,
+        "macro_f1": 0.4913261552254019,
+        "majority_macro_f1": 0.08837272113436867,
+        "confusion_matrix": [
+          [
+            1198,
+            110,
+            117,
+            117,
+            94
+          ],
+          [
+            300,
+            415,
+            108,
+            106,
+            106
+          ],
+          [
+            241,
+            93,
+            518,
+            83,
+            119
+          ],
+          [
+            263,
+            88,
+            73,
+            449,
+            116
+          ],
+          [
+            297,
+            103,
+            164,
+            113,
+            378
+          ]
+        ],
+        "folds": [
+          {
+            "fold": 0,
+            "n_test": 1154,
+            "n_test_combinations": 1109,
+            "majority_label": "Major",
+            "accuracy": 0.4800693240901213,
+            "majority_accuracy": 0.2833622183708839
+          },
+          {
+            "fold": 1,
+            "n_test": 1153,
+            "n_test_combinations": 1108,
+            "majority_label": "Major",
+            "accuracy": 0.5151777970511708,
+            "majority_accuracy": 0.28360797918473546
+          },
+          {
+            "fold": 2,
+            "n_test": 1155,
+            "n_test_combinations": 1111,
+            "majority_label": "Major",
+            "accuracy": 0.509090909090909,
+            "majority_accuracy": 0.283982683982684
+          },
+          {
+            "fold": 3,
+            "n_test": 1154,
+            "n_test_combinations": 1110,
+            "majority_label": "Major",
+            "accuracy": 0.5181975736568457,
+            "majority_accuracy": 0.2833622183708839
+          },
+          {
+            "fold": 4,
+            "n_test": 1153,
+            "n_test_combinations": 1109,
+            "majority_label": "Major",
+            "accuracy": 0.5411968777103209,
+            "majority_accuracy": 0.28360797918473546
+          }
+        ]
+      },
+      {
+        "scope": "card",
+        "n_readings": 5769,
+        "n_combinations": 5547,
+        "target": "first_drawn_card_suit_or_major",
+        "labels": [
+          "Major",
+          "Cups",
+          "Pentacles",
+          "Swords",
+          "Wands"
+        ],
+        "accuracy": 0.47755243543075054,
+        "majority_accuracy": 0.28358467672040216,
+        "macro_f1": 0.4537236971693293,
+        "majority_macro_f1": 0.08837272113436867,
+        "confusion_matrix": [
+          [
+            1159,
+            113,
+            130,
+            127,
+            107
+          ],
+          [
+            310,
+            384,
+            105,
+            99,
+            137
+          ],
+          [
+            253,
+            90,
+            477,
+            83,
+            151
+          ],
+          [
+            318,
+            92,
+            85,
+            354,
+            140
+          ],
+          [
+            304,
+            101,
+            157,
+            112,
+            381
+          ]
+        ],
+        "folds": [
+          {
+            "fold": 0,
+            "n_test": 1154,
+            "n_test_combinations": 1109,
+            "majority_label": "Major",
+            "accuracy": 0.4393414211438475,
+            "majority_accuracy": 0.2833622183708839
+          },
+          {
+            "fold": 1,
+            "n_test": 1153,
+            "n_test_combinations": 1108,
+            "majority_label": "Major",
+            "accuracy": 0.47267996530789247,
+            "majority_accuracy": 0.28360797918473546
+          },
+          {
+            "fold": 2,
+            "n_test": 1155,
+            "n_test_combinations": 1111,
+            "majority_label": "Major",
+            "accuracy": 0.48225108225108226,
+            "majority_accuracy": 0.283982683982684
+          },
+          {
+            "fold": 3,
+            "n_test": 1154,
+            "n_test_combinations": 1110,
+            "majority_label": "Major",
+            "accuracy": 0.48873483535528595,
+            "majority_accuracy": 0.2833622183708839
+          },
+          {
+            "fold": 4,
+            "n_test": 1153,
+            "n_test_combinations": 1109,
+            "majority_label": "Major",
+            "accuracy": 0.5047701647875108,
+            "majority_accuracy": 0.28360797918473546
+          }
+        ]
+      },
+      {
+        "scope": "advice",
+        "n_readings": 5769,
+        "n_combinations": 5547,
+        "target": "first_drawn_card_suit_or_major",
+        "labels": [
+          "Major",
+          "Cups",
+          "Pentacles",
+          "Swords",
+          "Wands"
+        ],
+        "accuracy": 0.36574796325186343,
+        "majority_accuracy": 0.28358467672040216,
+        "macro_f1": 0.32604747708202175,
+        "majority_macro_f1": 0.08837272113436867,
+        "confusion_matrix": [
+          [
+            1148,
+            119,
+            112,
+            129,
+            128
+          ],
+          [
+            543,
+            227,
+            89,
+            77,
+            99
+          ],
+          [
+            543,
+            91,
+            239,
+            68,
+            113
+          ],
+          [
+            505,
+            84,
+            62,
+            261,
+            77
+          ],
+          [
+            537,
+            77,
+            121,
+            85,
+            235
+          ]
+        ],
+        "folds": [
+          {
+            "fold": 0,
+            "n_test": 1154,
+            "n_test_combinations": 1109,
+            "majority_label": "Major",
+            "accuracy": 0.3613518197573657,
+            "majority_accuracy": 0.2833622183708839
+          },
+          {
+            "fold": 1,
+            "n_test": 1153,
+            "n_test_combinations": 1108,
+            "majority_label": "Major",
+            "accuracy": 0.35732870771899394,
+            "majority_accuracy": 0.28360797918473546
+          },
+          {
+            "fold": 2,
+            "n_test": 1155,
+            "n_test_combinations": 1111,
+            "majority_label": "Major",
+            "accuracy": 0.37316017316017314,
+            "majority_accuracy": 0.283982683982684
+          },
+          {
+            "fold": 3,
+            "n_test": 1154,
+            "n_test_combinations": 1110,
+            "majority_label": "Major",
+            "accuracy": 0.3648180242634315,
+            "majority_accuracy": 0.2833622183708839
+          },
+          {
+            "fold": 4,
+            "n_test": 1153,
+            "n_test_combinations": 1109,
+            "majority_label": "Major",
+            "accuracy": 0.3720728534258456,
+            "majority_accuracy": 0.28360797918473546
+          }
+        ]
+      }
+    ]
+  },
+  "policy": {
+    "pair_sample": "Uniform unique unordered reading pairs within each exact overlap, up to 8000 each. The same sampled pairs are reused across conditions. Shared readings mean pairs are statistically dependent.",
+    "masked": "Case-insensitively remove all canonical card names, article variants, common suit words, and arcana labels, then normalize whitespace. Role labels come from original text.",
+    "similarities": "L2-normalized English TF-IDF word unigrams/bigrams; Jaccard on its nonzero terms; L2-normalized 64-dimensional truncated SVD is a corpus-trained latent semantic check.",
+    "cluster": "K-means on masked role-specific SVD. Labels are the first drawn card's suit or Major Arcana. Permutations shuffle these labels across readings and serve as a descriptive null.",
+    "grounding": "Strictly masked sentences are compared to upright Tarotoo meanings and keyword phrases. Each control set draws three distinct undrawn cards, with the same suit as the drawn card in each position.",
+    "control_sets_per_reading": 32,
+    "generic_ratio": "Fraction of sentences without an exact normalized content-keyword phrase from any drawn card. A lexical non-match can still be a valid paraphrase.",
+    "prediction": "Five-fold stratified cross-validation grouped by unordered three-card combination. Training folds fit vocabulary and logistic model; each fold's training majority is the baseline."
+  }
+}

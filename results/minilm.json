@@ -1,0 +1,107 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "format": "ONNX AVX2 uint8",
+  "file_sha256": {
+    "onnx/model_quint8_avx2.onnx": "b941bf19f1f1283680f449fa6a7336bb5600bdcd5f84d10ddc5cd72218a0fd21",
+    "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+  },
+  "control_sets_per_draw": 32,
+  "overlap": [
+    {
+      "scope": "whole",
+      "shared_cards": 0,
+      "n_pairs": 8000,
+      "mean": 0.6037974953651428
+    },
+    {
+      "scope": "whole",
+      "shared_cards": 1,
+      "n_pairs": 8000,
+      "mean": 0.6370412707328796
+    },
+    {
+      "scope": "whole",
+      "shared_cards": 2,
+      "n_pairs": 8000,
+      "mean": 0.6693766117095947
+    },
+    {
+      "scope": "whole",
+      "shared_cards": 3,
+      "n_pairs": 225,
+      "mean": 0.7018832564353943
+    },
+    {
+      "scope": "card",
+      "shared_cards": 0,
+      "n_pairs": 7466,
+      "mean": 0.5515665411949158
+    },
+    {
+      "scope": "card",
+      "shared_cards": 1,
+      "n_pairs": 7446,
+      "mean": 0.5833908915519714
+    },
+    {
+      "scope": "card",
+      "shared_cards": 2,
+      "n_pairs": 7478,
+      "mean": 0.6117604374885559
+    },
+    {
+      "scope": "card",
+      "shared_cards": 3,
+      "n_pairs": 208,
+      "mean": 0.6517877578735352
+    },
+    {
+      "scope": "advice",
+      "shared_cards": 0,
+      "n_pairs": 5393,
+      "mean": 0.38967540860176086
+    },
+    {
+      "scope": "advice",
+      "shared_cards": 1,
+      "n_pairs": 5453,
+      "mean": 0.4080062210559845
+    },
+    {
+      "scope": "advice",
+      "shared_cards": 2,
+      "n_pairs": 5388,
+      "mean": 0.43097037076950073
+    },
+    {
+      "scope": "advice",
+      "shared_cards": 3,
+      "n_pairs": 151,
+      "mean": 0.4521847069263458
+    }
+  ],
+  "grounding": [
+    {
+      "role": "all",
+      "n_sentences": 22137,
+      "drawn_mean": 0.3743475377559662,
+      "control_mean": 0.29842573404312134,
+      "delta": 0.07592178881168365
+    },
+    {
+      "role": "advice",
+      "n_sentences": 7482,
+      "drawn_mean": 0.3204946219921112,
+      "control_mean": 0.26652032136917114,
+      "delta": 0.05397426337003708
+    },
+    {
+      "role": "card",
+      "n_sentences": 14655,
+      "drawn_mean": 0.4018417000770569,
+      "control_mean": 0.3147147595882416,
+      "delta": 0.08712692558765411
+    }
+  ]
+}

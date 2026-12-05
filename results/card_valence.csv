@@ -1,0 +1,79 @@
+card,suit,valence,expanded_valence,borderline,rationale,reference_upright_keywords
+The Fool,major,positive,positive,False,Predominantly favorable upright themes,new beginnings | spontaneity | innocence | leap of faith | free spirit
+The Magician,major,positive,positive,False,Predominantly favorable upright themes,manifestation | willpower | resourcefulness | skill | focused action
+The High Priestess,major,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",intuition | inner wisdom | mystery | the subconscious | stillness
+The Empress,major,positive,positive,False,Predominantly favorable upright themes,abundance | nurturing | fertility | creativity | sensuality
+The Emperor,major,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",structure | authority | stability | leadership | discipline
+The Hierophant,major,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",tradition | guidance | shared values | institutions | mentorship
+The Lovers,major,positive,positive,False,Predominantly favorable upright themes,love | union | alignment | meaningful choice | harmony
+The Chariot,major,positive,positive,False,Predominantly favorable upright themes,determination | victory | willpower | self-control | momentum
+Strength,major,positive,positive,False,Predominantly favorable upright themes,courage | inner strength | patience | compassion | gentle power
+The Hermit,major,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",introspection | solitude | inner guidance | wisdom | searching
+Wheel of Fortune,major,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",change | cycles | destiny | turning point | luck
+Justice,major,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",fairness | truth | accountability | cause and effect | clarity
+The Hanged Man,major,neutral,negative,True,Suspension balanced by a new perspective,surrender | new perspective | pause | letting go | suspension
+Death,major,negative,negative,False,"Endings, release and transition, with renewal acknowledged",endings | transformation | transition | release | renewal
+Temperance,major,positive,positive,False,Predominantly favorable upright themes,balance | moderation | patience | blending | healing
+The Devil,major,negative,negative,False,Unhealthy attachments and feeling trapped,attachment | temptation | unhealthy patterns | materialism | feeling trapped
+The Tower,major,negative,negative,False,Disruption and sudden upheaval,sudden upheaval | revelation | collapse of the false | disruption | awakening
+The Star,major,positive,positive,False,Predominantly favorable upright themes,hope | renewal | healing | inspiration | faith
+The Moon,major,neutral,negative,True,Uncertainty balanced by intuition,illusion | intuition | uncertainty | the subconscious | dreams
+The Sun,major,positive,positive,False,Predominantly favorable upright themes,joy | success | vitality | clarity | confidence
+Judgement,major,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",awakening | reckoning | renewal | calling | self-evaluation
+The World,major,positive,positive,False,Predominantly favorable upright themes,completion | fulfillment | wholeness | achievement | integration
+Ace of Wands,wands,positive,positive,False,Predominantly favorable upright themes,inspiration | new opportunity | creative spark | enthusiasm | potential
+Two of Wands,wands,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",planning | future vision | decision | expansion | the world in hand
+Three of Wands,wands,positive,positive,False,Predominantly favorable upright themes,progress | expansion | foresight | ships coming in | momentum
+Four of Wands,wands,positive,positive,False,Predominantly favorable upright themes,celebration | homecoming | milestone | community | stability
+Five of Wands,wands,negative,negative,False,Friction and conflict,conflict | competition | friction | clashing egos | scattered effort
+Six of Wands,wands,positive,positive,False,Predominantly favorable upright themes,victory | recognition | success | confidence | public acclaim
+Seven of Wands,wands,neutral,negative,True,Pressure balanced by conviction and perseverance,defense | standing your ground | perseverance | conviction | holding advantage
+Eight of Wands,wands,positive,positive,False,Predominantly favorable upright themes,swift movement | momentum | news arriving | alignment | rapid progress
+Nine of Wands,wands,neutral,negative,True,Guardedness balanced by resilience,resilience | last stand | persistence | guardedness | nearly there
+Ten of Wands,wands,negative,negative,False,Burden and overload,burden | overload | responsibility | carrying too much | final effort
+Page of Wands,wands,positive,positive,False,Predominantly favorable upright themes,enthusiasm | exploration | free spirit | exciting news | curiosity
+Knight of Wands,wands,positive,positive,False,Predominantly favorable upright themes,action | adventure | passion | bold pursuit | charisma
+Queen of Wands,wands,positive,positive,False,Predominantly favorable upright themes,confidence | warmth | determination | magnetism | independence
+King of Wands,wands,positive,positive,False,Predominantly favorable upright themes,visionary leadership | boldness | entrepreneurship | mastery of fire | inspiration
+Ace of Cups,cups,positive,positive,False,Predominantly favorable upright themes,new love | emotional beginning | compassion | overflowing heart | spiritual opening
+Two of Cups,cups,positive,positive,False,Predominantly favorable upright themes,partnership | mutual attraction | connection | harmony | union of equals
+Three of Cups,cups,positive,positive,False,Predominantly favorable upright themes,celebration | friendship | community | joy shared | creative collaboration
+Four of Cups,cups,negative,negative,False,"Apathy, disconnection and a missed offer",apathy | contemplation | disconnection | missed offer | reevaluation
+Five of Cups,cups,negative,negative,False,Grief and loss,loss | grief | regret | focusing on what's gone | disappointment
+Six of Cups,cups,positive,positive,False,Predominantly favorable upright themes,nostalgia | childhood | innocence | reunion | simple kindness
+Seven of Cups,cups,neutral,negative,True,Illusion balanced by multiple options,choices | fantasy | illusion | wishful thinking | options
+Eight of Cups,cups,neutral,negative,True,Leaving behind balanced by seeking meaning,walking away | seeking deeper meaning | leaving behind | disillusionment | quest
+Nine of Cups,cups,positive,positive,False,Predominantly favorable upright themes,wishes fulfilled | contentment | satisfaction | pleasure | gratitude
+Ten of Cups,cups,positive,positive,False,Predominantly favorable upright themes,lasting happiness | family harmony | emotional fulfillment | love realized | belonging
+Page of Cups,cups,positive,positive,False,Predominantly favorable upright themes,emotional openness | creative message | intuition budding | sensitivity | sweet surprise
+Knight of Cups,cups,positive,positive,False,Predominantly favorable upright themes,romance | charm | invitation | following the heart | idealism
+Queen of Cups,cups,positive,positive,False,Predominantly favorable upright themes,compassion | emotional depth | intuition | nurturing presence | empathy
+King of Cups,cups,positive,positive,False,Predominantly favorable upright themes,emotional mastery | calm authority | diplomacy | balance of heart and head | wise counsel
+Ace of Swords,swords,positive,positive,False,Predominantly favorable upright themes,clarity | breakthrough | truth | new idea | mental sharpness
+Two of Swords,swords,neutral,negative,True,Stalemate balanced by a truce,stalemate | difficult choice | avoidance | blocked feelings | truce
+Three of Swords,swords,negative,negative,False,Heartbreak and separation,heartbreak | painful truth | grief | sorrow | separation
+Four of Swords,swords,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",rest | recovery | retreat | stillness | recharging
+Five of Swords,swords,negative,negative,False,Conflict and hollow victory,hollow victory | conflict | winning at all costs | discord | self-interest
+Six of Swords,swords,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",transition | moving on | calmer waters | passage | gradual healing
+Seven of Swords,swords,negative,negative,False,Deception and evasion,deception | strategy | acting alone | getting away with it | cunning
+Eight of Swords,swords,negative,negative,False,Feeling trapped and restricted,feeling trapped | self-restriction | victim mindset | mental prison | paralysis
+Nine of Swords,swords,negative,negative,False,Anxiety and mental anguish,anxiety | sleepless nights | worry | dread | mental anguish
+Ten of Swords,swords,negative,negative,False,Painful ending and collapse,painful ending | rock bottom | betrayal | collapse | the worst is over
+Page of Swords,swords,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",curiosity | vigilance | new ideas | mental energy | truth-seeking
+Knight of Swords,swords,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",decisive action | ambition | directness | charging ahead | intellectual drive
+Queen of Swords,swords,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",clear judgment | independence | honest communication | boundaries | experienced wisdom
+King of Swords,swords,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",intellectual authority | truth | impartial judgment | strategy | ethical clarity
+Ace of Pentacles,pentacles,positive,positive,False,Predominantly favorable upright themes,new opportunity | prosperity | manifestation | solid start | material gift
+Two of Pentacles,pentacles,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",juggling priorities | adaptability | balance in motion | flexibility | managing change
+Three of Pentacles,pentacles,positive,positive,False,Predominantly favorable upright themes,teamwork | craftsmanship | skill recognized | collaboration | building together
+Four of Pentacles,pentacles,neutral,negative,True,Possessiveness balanced by security,security | holding on | control | saving | possessiveness
+Five of Pentacles,pentacles,negative,negative,False,Hardship and scarcity,hardship | scarcity | feeling left out in the cold | financial loss | isolation
+Six of Pentacles,pentacles,positive,positive,False,Predominantly favorable upright themes,generosity | giving and receiving | support | fairness | charity
+Seven of Pentacles,pentacles,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",patience | assessment | long-term view | slow growth | waiting for harvest
+Eight of Pentacles,pentacles,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",diligence | skill-building | craftsmanship | dedication | mastery through repetition
+Nine of Pentacles,pentacles,positive,positive,False,Predominantly favorable upright themes,self-sufficiency | earned luxury | independence | refinement | enjoying success
+Ten of Pentacles,pentacles,positive,positive,False,Predominantly favorable upright themes,legacy | lasting wealth | family security | inheritance | long-term foundations
+Page of Pentacles,pentacles,positive,positive,False,Predominantly favorable upright themes,studiousness | new practical skill | opportunity to learn | grounded ambition | diligent beginnings
+Knight of Pentacles,pentacles,neutral,neutral,False,"Mixed, descriptive or context-dependent upright themes",reliability | methodical progress | hard work | patience | commitment to routine
+Queen of Pentacles,pentacles,positive,positive,False,Predominantly favorable upright themes,nurturing practicality | resourcefulness | warmth and security | working provider | down-to-earth care
+King of Pentacles,pentacles,positive,positive,False,Predominantly favorable upright themes,material mastery | abundance | steady leadership | business acumen | reliable provider
