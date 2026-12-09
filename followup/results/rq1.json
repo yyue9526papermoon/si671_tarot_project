@@ -1,0 +1,282 @@
+{
+  "n_discovery": 4037,
+  "n_heldout": 1732,
+  "min_support": 0.02,
+  "n_frequent_phrases": 750,
+  "n_frequent_itemsets": 2635,
+  "top_phrases": [
+    {
+      "phrase": "suggests that",
+      "discovery_count": 2431,
+      "discovery_support": 0.6021798365122616,
+      "heldout_count": 1027,
+      "heldout_support": 0.5929561200923787,
+      "discovery_witness_1": 3,
+      "discovery_witness_2": 5,
+      "heldout_disjoint_pair_count": 467603,
+      "heldout_disjoint_pair_support": 0.3513566517639103
+    },
+    {
+      "phrase": "indicates that",
+      "discovery_count": 1674,
+      "discovery_support": 0.41466435471885066,
+      "heldout_count": 689,
+      "heldout_support": 0.39780600461893767,
+      "discovery_witness_1": 3,
+      "discovery_witness_2": 15,
+      "heldout_disjoint_pair_count": 210481,
+      "heldout_disjoint_pair_support": 0.15815531427283316
+    },
+    {
+      "phrase": "to make",
+      "discovery_count": 1331,
+      "discovery_support": 0.329700272479564,
+      "heldout_count": 554,
+      "heldout_support": 0.31986143187066973,
+      "discovery_witness_1": 1,
+      "discovery_witness_2": 3,
+      "heldout_disjoint_pair_count": 134846,
+      "heldout_disjoint_pair_support": 0.101323214486982
+    },
+    {
+      "phrase": "your life",
+      "discovery_count": 1220,
+      "discovery_support": 0.3022046073817191,
+      "heldout_count": 542,
+      "heldout_support": 0.312933025404157,
+      "discovery_witness_1": 8,
+      "discovery_witness_2": 10,
+      "heldout_disjoint_pair_count": 129360,
+      "heldout_disjoint_pair_support": 0.09720103693128451
+    },
+    {
+      "phrase": "time to",
+      "discovery_count": 1141,
+      "discovery_support": 0.2826356205102799,
+      "heldout_count": 496,
+      "heldout_support": 0.2863741339491917,
+      "discovery_witness_1": 3,
+      "discovery_witness_2": 5,
+      "heldout_disjoint_pair_count": 107713,
+      "heldout_disjoint_pair_support": 0.08093549235451028
+    },
+    {
+      "phrase": "need to",
+      "discovery_count": 931,
+      "discovery_support": 0.2306167946494922,
+      "heldout_count": 435,
+      "heldout_support": 0.25115473441108543,
+      "discovery_witness_1": 5,
+      "discovery_witness_2": 22,
+      "heldout_disjoint_pair_count": 83311,
+      "heldout_disjoint_pair_support": 0.06259984220610888
+    },
+    {
+      "phrase": "encourages you",
+      "discovery_count": 799,
+      "discovery_support": 0.19791924696556848,
+      "heldout_count": 345,
+      "heldout_support": 0.19919168591224018,
+      "discovery_witness_1": 5,
+      "discovery_witness_2": 8,
+      "heldout_disjoint_pair_count": 52349,
+      "heldout_disjoint_pair_support": 0.03933501145884209
+    },
+    {
+      "phrase": "move forward",
+      "discovery_count": 736,
+      "discovery_support": 0.18231359920733217,
+      "heldout_count": 315,
+      "heldout_support": 0.18187066974595842,
+      "discovery_witness_1": 1,
+      "discovery_witness_2": 14,
+      "heldout_disjoint_pair_count": 43202,
+      "heldout_disjoint_pair_support": 0.032461960401247325
+    },
+    {
+      "phrase": "your goals",
+      "discovery_count": 719,
+      "discovery_support": 0.17810255139955414,
+      "heldout_count": 314,
+      "heldout_support": 0.1812933025404157,
+      "discovery_witness_1": 3,
+      "discovery_witness_2": 12,
+      "heldout_disjoint_pair_count": 42531,
+      "heldout_disjoint_pair_support": 0.03195777134913777
+    },
+    {
+      "phrase": "a reminder",
+      "discovery_count": 617,
+      "discovery_support": 0.15283626455288582,
+      "heldout_count": 256,
+      "heldout_support": 0.14780600461893764,
+      "discovery_witness_1": 1,
+      "discovery_witness_2": 21,
+      "heldout_disjoint_pair_count": 28802,
+      "heldout_disjoint_pair_support": 0.02164180786715257
+    }
+  ],
+  "top_itemsets": [
+    {
+      "phrase1": "indicates that",
+      "phrase2": "suggests that",
+      "discovery_count": 1181,
+      "discovery_support": 0.2925439682932871,
+      "heldout_count": 478,
+      "heldout_support": 0.2759815242494226,
+      "discovery_lift": 1.1715699789703584
+    },
+    {
+      "phrase1": "indicates that",
+      "phrase2": "suggests that you",
+      "discovery_count": 1000,
+      "discovery_support": 0.24770869457517958,
+      "heldout_count": 403,
+      "heldout_support": 0.23267898383371824,
+      "discovery_lift": 1.1862218437595682
+    },
+    {
+      "phrase1": "indicates that you",
+      "phrase2": "suggests that",
+      "discovery_count": 985,
+      "discovery_support": 0.2439930641565519,
+      "heldout_count": 379,
+      "heldout_support": 0.21882217090069284,
+      "discovery_lift": 1.196579357644808
+    },
+    {
+      "phrase1": "indicates that you",
+      "phrase2": "suggests that you",
+      "discovery_count": 839,
+      "discovery_support": 0.20782759474857568,
+      "heldout_count": 325,
+      "heldout_support": 0.18764434180138567,
+      "discovery_lift": 1.218750528496343
+    },
+    {
+      "phrase1": "suggests that",
+      "phrase2": "to make",
+      "discovery_count": 836,
+      "discovery_support": 0.20708446866485014,
+      "heldout_count": 350,
+      "heldout_support": 0.20207852193995382,
+      "discovery_lift": 1.0430425189783479
+    },
+    {
+      "phrase1": "suggests that",
+      "phrase2": "your life",
+      "discovery_count": 723,
+      "discovery_support": 0.17909338617785484,
+      "heldout_count": 326,
+      "heldout_support": 0.18822170900692842,
+      "discovery_lift": 0.9841295156145686
+    },
+    {
+      "phrase1": "suggests that you",
+      "phrase2": "to make",
+      "discovery_count": 708,
+      "discovery_support": 0.17537775575922715,
+      "heldout_count": 293,
+      "heldout_support": 0.16916859122401848,
+      "discovery_lift": 1.056273959015094
+    },
+    {
+      "phrase1": "suggests that",
+      "phrase2": "time to",
+      "discovery_count": 707,
+      "discovery_support": 0.17513004706465196,
+      "heldout_count": 299,
+      "heldout_support": 0.17263279445727484,
+      "discovery_lift": 1.0289814840518559
+    },
+    {
+      "phrase1": "suggests that you",
+      "phrase2": "your life",
+      "discovery_count": 620,
+      "discovery_support": 0.15357939063661136,
+      "heldout_count": 265,
+      "heldout_support": 0.15300230946882218,
+      "discovery_lift": 1.0091442026239184
+    },
+    {
+      "phrase1": "need to",
+      "phrase2": "suggests that",
+      "discovery_count": 614,
+      "discovery_support": 0.15209313846916026,
+      "heldout_count": 285,
+      "heldout_support": 0.16454965357967669,
+      "discovery_lift": 1.0951975932073235
+    }
+  ],
+  "heldout_disjoint_pairs": 1330850,
+  "n_frozen_phrases": 20,
+  "phrase_policy": "Count document-level 2–4 word items containing a non-stopword. Freeze at most 20 by discovery support, each witnessed in two zero-overlap discovery draws. Keep the higher-ranked of nested phrases. All reported held-out disjoint pair counts use the entire held-out pair space.",
+  "templates": {
+    "jaccard_threshold": 0.55,
+    "n_representatives": 25,
+    "n_discovery_cross_draw_pairs": 110,
+    "n_heldout_sentences": 6659,
+    "n_eligible_heldout_sentences": 6656,
+    "n_heldout_matched_sentences": 16,
+    "n_heldout_matched_readings": 16,
+    "heldout_sentence_coverage": 0.0024027631776543023,
+    "heldout_reading_coverage": 0.009237875288683603,
+    "top_representatives": [
+      {
+        "representative_id": 8,
+        "text": "| is a card of new beginnings.",
+        "discovery_reading_id": 108,
+        "discovery_sentence_number": 5,
+        "discovery_matches": 2,
+        "discovery_marginal_coverage": 3,
+        "heldout_matches": 3
+      },
+      {
+        "representative_id": 22,
+        "text": "It is a reminder that you have the power to create the life you want.",
+        "discovery_reading_id": 519,
+        "discovery_sentence_number": 2,
+        "discovery_matches": 1,
+        "discovery_marginal_coverage": 2,
+        "heldout_matches": 2
+      },
+      {
+        "representative_id": 2,
+        "text": "| suggests that you are on the brink of a new journey.",
+        "discovery_reading_id": 3514,
+        "discovery_sentence_number": 1,
+        "discovery_matches": 7,
+        "discovery_marginal_coverage": 8,
+        "heldout_matches": 1
+      },
+      {
+        "representative_id": 4,
+        "text": "You have the power to make your dreams a reality.",
+        "discovery_reading_id": 710,
+        "discovery_sentence_number": 5,
+        "discovery_matches": 3,
+        "discovery_marginal_coverage": 4,
+        "heldout_matches": 1
+      },
+      {
+        "representative_id": 6,
+        "text": "| suggests that you are in the midst of a period of growth and expansion.",
+        "discovery_reading_id": 4810,
+        "discovery_sentence_number": 1,
+        "discovery_matches": 3,
+        "discovery_marginal_coverage": 4,
+        "heldout_matches": 1
+      },
+      {
+        "representative_id": 7,
+        "text": "| suggests that you are in a place of emotional abundance.",
+        "discovery_reading_id": 5271,
+        "discovery_sentence_number": 1,
+        "discovery_matches": 3,
+        "discovery_marginal_coverage": 4,
+        "heldout_matches": 1
+      }
+    ],
+    "policy": "Exact contiguous three-word shingle Jaccard. Select up to 25 nonredundant discovery exemplars by marginal discovery coverage. A discovery neighbor or held-out match must share zero cards with the exemplar. Count each held-out sentence at most once, assigned to its best eligible exemplar."
+  }
+}

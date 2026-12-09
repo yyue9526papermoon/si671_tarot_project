@@ -1,0 +1,211 @@
+{
+  "seed": 671,
+  "data": {
+    "n_total": 5769,
+    "n_discovery": 4037,
+    "n_heldout": 1732,
+    "n_eligible": 1732,
+    "test_combo_count": 1665,
+    "n_pairs_by_shared_card": {
+      "0": 4000,
+      "1": 4000,
+      "2": 4000
+    },
+    "n_available_pairs_by_shared_card": {
+      "0": 1330850,
+      "1": 163514,
+      "2": 4615,
+      "3": 67
+    },
+    "source_sha256": {
+      "tarot_readings.csv": "a9c12e7a601dcba7f1d5dc216e10ca2206ea0bd8b4e0d3adcf0ccbd5a254bb6b",
+      "cards.jsonl": "42308076c8c474e1d37a1ce8a2cded6be956d11d4e16f3b124060b19d6138e89"
+    }
+  },
+  "primary_metric": "minilm",
+  "metrics": [
+    {
+      "metric": "minilm",
+      "variant": "masked",
+      "mean_by_overlap": {
+        "0": 0.47668027877807617,
+        "1": 0.5181998014450073,
+        "2": 0.5582764744758606
+      },
+      "gap_2_minus_0": 0.08159619569778442,
+      "permutation": {
+        "repeats": 999,
+        "null_mean": 1.7955138901015744e-05,
+        "null_95": [
+          -0.006439821422100067,
+          0.005962830781936644
+        ],
+        "p_one_sided": 0.001
+      }
+    },
+    {
+      "metric": "minilm",
+      "variant": "templates_removed",
+      "mean_by_overlap": {
+        "0": 0.430294007062912,
+        "1": 0.4780101180076599,
+        "2": 0.5188806056976318
+      },
+      "gap_2_minus_0": 0.08858659863471985,
+      "permutation": {
+        "repeats": 999,
+        "null_mean": 6.418026896426454e-05,
+        "null_95": [
+          -0.006038874387741089,
+          0.005977039039134977
+        ],
+        "p_one_sided": 0.001
+      }
+    },
+    {
+      "metric": "minilm",
+      "variant": "matched_random",
+      "mean_by_overlap": {
+        "0": 0.45158031582832336,
+        "1": 0.4905357360839844,
+        "2": 0.5274510383605957
+      },
+      "gap_2_minus_0": 0.07587072253227234,
+      "permutation": {
+        "repeats": 999,
+        "null_mean": 3.599649062380195e-05,
+        "null_95": [
+          -0.005617272853851318,
+          0.004971760511398314
+        ],
+        "p_one_sided": 0.001
+      }
+    },
+    {
+      "metric": "tfidf",
+      "variant": "masked",
+      "mean_by_overlap": {
+        "0": 0.025836050510406494,
+        "1": 0.03820275142788887,
+        "2": 0.05213888734579086
+      },
+      "gap_2_minus_0": 0.02630283683538437,
+      "permutation": {
+        "repeats": 999,
+        "null_mean": 4.610076757671777e-06,
+        "null_95": [
+          -0.001069765444844961,
+          0.0009800929576158522
+        ],
+        "p_one_sided": 0.001
+      }
+    },
+    {
+      "metric": "tfidf",
+      "variant": "templates_removed",
+      "mean_by_overlap": {
+        "0": 0.020976321771740913,
+        "1": 0.03370778635144234,
+        "2": 0.04823054373264313
+      },
+      "gap_2_minus_0": 0.027254221960902214,
+      "permutation": {
+        "repeats": 999,
+        "null_mean": 1.6451273040729575e-05,
+        "null_95": [
+          -0.0010822446085512639,
+          0.0011019540019333361
+        ],
+        "p_one_sided": 0.001
+      }
+    },
+    {
+      "metric": "tfidf",
+      "variant": "matched_random",
+      "mean_by_overlap": {
+        "0": 0.024102862924337387,
+        "1": 0.03502518683671951,
+        "2": 0.04798514023423195
+      },
+      "gap_2_minus_0": 0.023882277309894562,
+      "permutation": {
+        "repeats": 999,
+        "null_mean": 4.031284333905205e-06,
+        "null_95": [
+          -0.0009905217215418814,
+          0.0009429275058209892
+        ],
+        "p_one_sided": 0.001
+      }
+    }
+  ],
+  "ablation": {
+    "frozen_phrases": [
+      "suggests that",
+      "indicates that",
+      "to make",
+      "your life",
+      "time to",
+      "need to",
+      "encourages you",
+      "move forward",
+      "your goals",
+      "a reminder",
+      "a new",
+      "period of",
+      "hard work",
+      "in order",
+      "order to",
+      "a period",
+      "make the",
+      "be feeling",
+      "sense of",
+      "a card"
+    ],
+    "random_repeats": 5,
+    "readings_affected": 1717,
+    "words_before": 132841,
+    "words_removed": 15692,
+    "contrasts": [
+      {
+        "metric": "minilm",
+        "removed_minus_masked": 0.006990402936935425,
+        "random_minus_masked": -0.005725473165512085,
+        "removed_minus_random": 0.01271587610244751,
+        "random_replicate_gaps": [
+          0.07491734623908997,
+          0.07605099678039551,
+          0.0762181282043457,
+          0.07626417279243469,
+          0.07590314745903015
+        ]
+      },
+      {
+        "metric": "tfidf",
+        "removed_minus_masked": 0.0009513851255178452,
+        "random_minus_masked": -0.002420559525489807,
+        "removed_minus_random": 0.0033719446510076523,
+        "random_replicate_gaps": [
+          0.024144906550645828,
+          0.02400127984583378,
+          0.02350001409649849,
+          0.023803818970918655,
+          0.023961378261446953
+        ]
+      }
+    ]
+  },
+  "settings": {
+    "split": "70/30 grouped by unordered three-card combination; vocabulary fit on discovery",
+    "sampling": "balanced uniform sample of unique held-out pairs with 0, 1 or 2 shared cards",
+    "masking": "full deck names, aliases, and standalone suit/Arcana words; mark hidden spans",
+    "null": "reassign complete reading representations to slots in the same fixed pair graph",
+    "deletion": "leftmost longest match in each contiguous span; independent circular shift of the same deletion mask inside each original sentence/name-bounded span",
+    "eligibility": "both endpoints have a nonempty frozen-vocabulary vector in every view",
+    "minilm": {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "max_wordpieces": 256
+    }
+  }
+}

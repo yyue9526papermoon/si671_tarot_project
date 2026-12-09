@@ -1,0 +1,333 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.84in]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs,tabularx,float}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+\definecolor{accent}{HTML}{0E5E63}
+\definecolor{quiet}{HTML}{405060}
+\hypersetup{
+  colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
+  pdftitle={Recurring Language and Card Sensitivity in AI Tarot Readings},
+  pdfauthor={Yue Yu and Xiaowei Chen}
+}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlength{\abovecaptionskip}{0.45em}
+\setlength{\belowcaptionskip}{0.15em}
+\renewcommand{\arraystretch}{1.13}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\RQ}[1]{\textnormal{\textsc{rq#1}}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\contributionYue}{\rule{0.69\linewidth}{0.45pt}}
+\newcommand{\contributionXiaowei}{\rule{0.69\linewidth}{0.45pt}}
+
+\begin{document}
+\begin{flushleft}
+{\small\bfseries\color{accent} University of Michigan \quad SI 671 Data Mining\par}
+\vspace{0.65em}
+{\LARGE\bfseries Recurring Language and Card Sensitivity\\[0.15em]
+in AI Tarot Readings\par}
+\vspace{0.65em}
+{\large Yue Yu \quad Xiaowei Chen\par}
+\end{flushleft}
+\vspace{0.5em}
+
+\section*{Abstract}
+AI-generated tarot readings can reuse familiar wording while adapting to the cards in a draw. We study how these two behaviors coexist in text. In a corpus of 5,769 English three-card readings, we discover recurring phrases in one split and evaluate them on 1,732 held-out readings. The phrase \emph{suggests that} appears in 59.3\% of held-out readings and in both texts of 35.1\% of zero-overlap pairs. With card names and suit labels masked, the average MiniLM cosine for pairs sharing two cards exceeds the average for pairs sharing zero by 0.082. The gap remains after removing 20 frequent phrases (0.089), with 0.076 under matched random deletion. A local generation experiment uses 48 readings from 12 base draws to isolate a one-card substitution and compare it with repeated generation of the same draw. The replaced card's own section changes most clearly. The two fixed-card sections show an average same-minus-swapped gap of $-0.005$ (95\% interval $[-0.023,0.013]$). These results describe how wording varies with cards under the evaluated corpus and generation setup.
+
+\section{Problem and objective}
+A three-card reading combines an input with explicit structure, the card identities and positions, with free-form language. Two readings can look similar because of reused openings and transitions, because they refer to the same cards, or because they develop similar advice. Distinguishing these possibilities matters for evaluating how a generative system responds to its input. The project treats tarot as a test case for mining the language of conditioned text generation.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}p{0.12\linewidth}Y@{}}
+\toprule
+\textbf{Question} & \textbf{Evidence used} \\
+\midrule
+\RQ{1} & Frequent itemsets and near-duplicate sentence matches across disjoint draws. \\
+\RQ{2} & Masked-text similarity for held-out pairs with zero, one, or two shared cards. \\
+\RQ{3} & The same paired comparison after targeted phrase removal and matched random deletion. \\
+\RQ{4} & Repeated local generations under a fixed draw and a third-card substitution. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+The first three questions separate repeated wording from the observed relationship with card overlap. The fourth asks whether swapping a card can change what the model says about the two cards that stay in the draw.
+
+\clearpage
+\section{Related work and choice of methods}
+\subsection*{Generic language and perceived relevance}
+Forer studied how people rated the personal fit of a shared personality description \cite{forer}. This gives a reason to examine the recurrence of seemingly personal wording across different inputs. We examine what is present in generated text. Reader perception would require ratings collected in a separate study. The distinction guides our choice of outcomes. An automatically detected phrase contributes evidence about reuse, and similarities between masked readings contribute evidence about patterns in language.
+
+\subsection*{Frequent itemsets and sentence resemblance}
+Agrawal and Srikant mine recurring itemsets from transactions using support and downward closure \cite{agrawal}. We treat one reading as a transaction and an observed word phrase as an item. This representation answers whether a phrase appears in many readings and whether two frequent phrases tend to occur in the same reading. To study larger units of reuse, we use Broder's word-shingle representation \cite{broder}. Three-word shingles retain short stretches of word order, and their exact Jaccard overlap captures sentence resemblance under a transparent rule. Phrase support and sentence resemblance capture reuse at complementary levels of text.
+
+\subsection*{Lexical and semantic similarity}
+TF--IDF emphasizes terms that distinguish readings. Two readings can nevertheless express similar ideas using different words. Sentence-BERT established a practical approach to comparing embeddings by cosine similarity \cite{sbert}. We use a frozen MiniLM sentence-transformer encoder \cite{minilm} for the primary semantic scores and retain TF--IDF as a lexical check. Agreement across the two representations makes the direction of the corpus result less dependent on a single representation. Each representation has its own cosine scale, so the sizes of its gaps are interpreted within that scale.
+
+\subsection*{From association to a controlled comparison}
+The corpus links naturally observed card overlap to wording similarity. The groupwise comparison can show whether a signal is present beyond a shuffled correspondence between text and cards. Deleting the discovered phrases asks how that association changes under a specific text transformation. A controlled local generation experiment then changes one card in the prompt and repeats each condition. The repeat provides a baseline for output variation when the cards stay fixed. Comparing the first two output sections separately asks whether the substitution has effects beyond the section that directly describes the changed card.
+
+\clearpage
+\section{Data, preparation, and analysis units}
+\subsection*{Public corpus and card-name reference}
+The Dendory English dataset \cite{dendory} contains a row for each three-card reading, with columns \code{Card 1}, \code{Card 2}, \code{Card 3}, and \code{Reading}. The released generation script identifies \code{text-davinci-003} and a common one-paragraph prompt. Our pinned CSV contains 5,769 data rows beneath the header. The three card fields record the input draw and the fourth field contains the generated paragraph. We use the 78 names from the Tarotoo card reference \cite{tarotoo} to standardize identities and build the masking lexicon. The reference contributes the name inventory. The text scores are computed from the generated readings.
+
+\subsection*{Grouped split}
+We form a group key from the unordered set of three card identities and split by this key at approximately 70/30 using seed 671. Different orderings of the same three cards stay together. The discovery split supplies phrase and sentence candidates and the TF--IDF vocabulary. The held-out split supplies the corpus results. There are 1,665 distinct draw groups among the 1,732 held-out readings.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}p{0.21\linewidth}rY@{}}
+\toprule
+\textbf{Input set} & \textbf{Readings} & \textbf{Role in the analysis}\\
+\midrule
+Discovery corpus & 4,037 & Estimate phrase support, select sentence representatives, and fit TF--IDF.\\
+Held-out corpus & 1,732 & Check cross-draw reuse and run RQ2/RQ3 on 12,000 sampled pairs.\\
+Local generations & 48 & Run RQ4 across 12 base draws with two conditions and two seeds.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection*{Masking and representation}
+We mask explicit card names, configured aliases, and standalone suit and Arcana labels in the generated text. The three recorded card fields remain available for determining how many cards a pair shares. Masked spans mark boundaries for phrase and shingle extraction so deletion cannot join words on opposite sides of a card name into an artificial phrase. Corpus pair scores use whole masked readings. MiniLM encodes up to 256 wordpieces and returns a normalized 384-dimensional vector. TF--IDF uses up to 20,000 unigram and bigram features. The controlled experiment applies name masking separately to each generated section before scoring.
+
+\subsection*{New generations for the intervention}
+The corpus has one paragraph per row and was collected for a different purpose. Its rows cannot supply repeated generations under matched seeds and a single controlled card substitution. We use a separate local Qwen3.5-2B run to obtain those observations. Its four output fields allow us to evaluate each card section and the overall summary individually.
+
+\clearpage
+\section{RQ1. Reuse across different draws}\label{sec:rq1}
+A reading can reuse a familiar opening while describing a different set of cards. We look for reuse in recurring phrases and near-duplicate sentences. The two units distinguish a short expression from a substantially longer passage of repeated wording.
+
+\subsection*{Frequent phrases and itemsets}
+Each discovery reading is a transaction containing its distinct contiguous phrases of two to four words. A phrase must contain at least one non-stopword. Its support is the fraction of readings that contain it. Repeating a phrase within one reading counts once. At 2\% discovery support, 750 phrases and 2,635 nonnested two-phrase itemsets survived. The search uses Apriori's downward-closure rule. A frequent pair can contain only phrases that are individually frequent.
+
+We froze 20 candidates in descending discovery support, requiring each to occur in two discovery readings with zero shared cards. If one phrase contained a previously selected phrase or was contained by it, we skipped it. We then recorded each frozen phrase's prevalence in the 1,732 held-out readings and counted its recurrence across all 1,330,850 held-out reading pairs with no shared cards.
+
+\begin{table}[H]
+\centering\small
+\caption{Examples of recurring phrases. The final column reports the fraction of zero-overlap pairs in which both texts contain the phrase.}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Phrase & Discovery support & Held-out support & Both texts \\
+\midrule
+\emph{suggests that}  & 60.2\% & 59.3\% & 35.1\% \\
+\emph{indicates that} & 41.5\% & 39.8\% & 15.8\% \\
+\emph{to make}        & 33.0\% & 32.0\% & 10.1\% \\
+\emph{your life}      & 30.2\% & 31.3\% & 9.7\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Near-duplicate sentences}
+We represent each masked sentence as a set of contiguous three-word shingles. The Jaccard score is the number of shared shingles divided by the number of distinct shingles in the two sentences combined. Across discovery sentences from disjoint draws, we found 110 pairs at or above 0.55 and selected 25 representatives by their added discovery coverage. Each eligible held-out sentence can match a representative only if the two draws share zero cards. We counted 16 matched sentences out of 6,659 (0.24\%), in 16 of 1,732 readings (0.92\%).
+
+Repeated short phrases are common across disjoint draws. Near-duplicate sentence coverage is low under this threshold and representative set. The frozen phrases define the wording removed in RQ3.
+
+\clearpage
+\section{RQ2. Shared cards and text similarity}\label{sec:rq2}
+After masking explicit card names, does sharing more cards still correspond to more similar descriptions? We embed each masked reading with frozen MiniLM and use the cosine of two reading vectors to compare their wording in the model's text representation. The lexical check uses cosine on TF--IDF unigrams and bigrams. The TF--IDF vocabulary and weights are fit on the discovery readings.
+
+\subsection*{Balanced comparisons on the held-out split}
+We sampled 4,000 unique pairs uniformly within each of three strata, defined by sharing zero, one, or two cards. We compare group means and report the two-minus-zero gap, \(\Delta_{2-0}\). The one-card stratum shows whether the intermediate level follows the same trend. Each reading can appear in several pairs, and the equal sample counts give the sampled groups the same size.
+
+\begin{table}[H]
+\centering\small
+\caption{Mean cosine by how many cards the paired readings share.}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Representation & 0 shared & 1 shared & 2 shared & \(\Delta_{2-0}\) \\
+\midrule
+MiniLM & 0.4767 & 0.5182 & 0.5583 & 0.0816 \\
+TF--IDF & 0.0258 & 0.0382 & 0.0521 & 0.0263 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{A shuffled-text comparison}
+A reading can be in multiple pairs, so we shuffle entire reading representations rather than pairs. In each of 999 permutations we reassign text vectors to reading IDs, holding the pair endpoints and overlap strata fixed. The design retains the graph of repeated uses of each reading while breaking the text-to-draw correspondence. The central 95\% of the permuted MiniLM gaps spans \([-0.0064,0.0060]\). The observed positive gap gives a one-sided permutation \(p=0.001\). TF--IDF gives \(p=0.001\) as well.
+
+The shared-card means increase in both representations. In MiniLM units, the average reading pair in the two-card stratum scores about 0.082 higher than one in the zero-card stratum. The score measures a difference in average similarity. Estimating how much variation in text similarity is attributable to card overlap would require comparing it with other potential sources of variation.
+
+\begin{center}
+\begin{tikzpicture}[x=2.0cm,y=9.6cm,font=\small]
+\draw[quiet!55] (-0.13,0.00) -- (2.28,0.00);
+\draw[quiet!55] (0,0.00) -- (0,0.12);
+\foreach \y/\tickvalue in {0.00/0.45,0.05/0.50,0.10/0.55}{
+  \draw[quiet!20] (0,\y) -- (2.28,\y);
+  \node[left] at (-0.04,\y) {\tickvalue};
+}
+\foreach \x in {0,1,2} {\node[below] at (\x,-0.006) {\x};}
+\draw[accent,thick] (0,0.0267) -- (1,0.0682) -- (2,0.1083);
+\foreach \x/\y in {0/0.0267,1/0.0682,2/0.1083} {\fill[accent] (\x,\y) circle (2pt);}
+\node[below] at (1,-0.039) {Shared cards};
+\node[above right,accent] at (0,0.122) {Mean MiniLM cosine};
+\end{tikzpicture}
+\end{center}
+
+\clearpage
+\section{RQ3. Similarity after removing recurring phrases}\label{sec:rq3}
+RQ1 identified wording that recurs across draws, and RQ2 found a shared-card similarity gap. Here we ask whether the gap persists when that wording is removed. Since deleting words changes the text available to the similarity measures, a matched random deletion helps distinguish removal of specific phrases from removing the same amount of text.
+
+\subsection*{Targeted deletion and matched control}
+The baseline retains the masked text from RQ2. We remove occurrences of the 20 frozen phrases by starting at the left of each span and taking the longest match at a position. This affects 1,717 of 1,732 held-out readings and deletes 15,692 of 132,841 analysis words (11.8\%).
+
+For each of five controls we circularly shift the targeted deletion mask by a random offset within each sentence span bounded by the card masks. This selects new positions while preserving how many words are removed in that span. The RQ2 pair set stays fixed across all comparisons. For each pair we average the five random-deletion cosine scores.
+
+\begin{table}[H]
+\centering\small
+\caption{Mean cosine and the two-minus-zero gap under each deletion condition.}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{MiniLM} & TF--IDF \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-6}
+Text condition & 0 shared & 1 shared & 2 shared & \(\Delta_{2-0}\) & \(\Delta_{2-0}\) \\
+\midrule
+Masked baseline & 0.4767 & 0.5182 & 0.5583 & 0.0816 & 0.0263 \\
+Targeted deletion & 0.4303 & 0.4780 & 0.5189 & 0.0886 & 0.0273 \\
+Matched random deletion & 0.4516 & 0.4905 & 0.5275 & 0.0759 & 0.0239 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{What the contrast shows}
+Targeted deletion reduces absolute MiniLM similarity in every stratum. The zero-card mean falls by 0.0464 and the two-card mean by 0.0394, so the difference between them increases by 0.0070. The targeted-deletion gap is 0.0127 larger than the average matched-random-deletion gap. TF--IDF gives the same ordering of the three gaps. Each of the six metric-by-condition gaps yields \(p=0.001\) compared to its own shuffled-text null. The changes between conditions are descriptive.
+
+The shared-card pattern survives the removal of the selected expressions. Some removed phrases can also occur in card-related descriptions, and the inventory only matches selected surface forms. The evidence applies to this deletion operation. Stock expressions outside the inventory and paraphrased templates can remain in the text.
+
+\clearpage
+\section{RQ4. Changing the third card}\label{sec:rq4-design}
+A generated reading can vary when the draw changes and when the model samples the same prompt again. The corpus comparisons cannot estimate ordinary rerun variation for a particular draw. We generate both conditions twice and compare how much the two fixed-card sections vary with and without the substitution.
+
+\subsection*{Generation plan}
+For each of 12 anchors, we sampled four distinct cards with plan seed 671. Let the four cards be \(c_1,c_2,c_3,c'_3\). Condition A used \(c_1,c_2,c_3\), and condition B used \(c_1,c_2,c'_3\). We reused the same two distinct generation seeds across A and B. The arrangement produced four outputs per anchor and 48 readings in total.
+
+\begin{table}[H]
+\centering\small
+\caption{Four generations per anchor. The seeds are distinct within each anchor and matched across conditions.}
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Condition & Ordered input & Seed 1 & Seed 2\\
+\midrule
+A & \(c_1,c_2,c_3\) & \(A_1\) & \(A_2\)\\
+B & \(c_1,c_2,c'_3\) & \(B_1\) & \(B_2\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We ran Qwen3.5-2B \cite{qwen} locally at Q4\_K\_M quantization \cite{unsloth}, using llama.cpp build b12977 \cite{llama}. The request specified three upright cards and required four JSON fields: \code{card1}, \code{card2}, \code{card3}, and \code{overall}. Temperature was 0.7, top-\(p\) was 0.9, and the completion cap was 260 tokens. Every output contained all four fields. The prompt requested at most 30 words per section. Twenty-nine of 192 sections exceeded this request and were retained. Generation resumed with a smaller context and batch size after memory interruptions, with an unchanged checkpoint, prompt, seed plan, and sampling settings.
+
+\subsection*{Same-draw baseline and swap comparison}
+After masking card names and suit labels, we compute MiniLM cosine for the corresponding section \(h\) in two outputs, written \(c_h(X,Y)\). Every pair differs in its generation seed. This makes the same-draw and swapped-draw conditions comparable with respect to seed variation:
+\[
+S_{\mathrm{same},h}=\frac{c_h(A_1,A_2)+c_h(B_1,B_2)}{2},
+\qquad
+S_{\mathrm{swap},h}=\frac{c_h(A_1,B_2)+c_h(A_2,B_1)}{2}.
+\]
+The outcome is \(\Delta_h=S_{\mathrm{same},h}-S_{\mathrm{swap},h}\). A positive value indicates lower similarity after replacing Card~3. For the primary outcome we average the two separately scored fixed-card sections. This excludes both the third-card section and the closing synthesis. We also score each section separately and score concatenated text for the whole response.
+
+\clearpage
+\section{RQ4 results. Where did the text change?}\label{sec:rq4-results}
+We averaged the gaps across the 12 anchors. The 95\% percentile intervals use 10,000 resamples of entire anchors, keeping the four generations of each anchor together. The two-sided test enumerates \(2^{12}\) anchor-level sign flips. The fixed-card average is the primary outcome. The other rows provide exploratory comparisons.
+
+\begin{table}[H]
+\centering\small
+\caption{Same-draw and swapped-draw cosine similarities across anchors. Each gap uses the unrounded means.}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Text scored & Same draw & Swapped draw & Gap & 95\% interval & \(p\)\\
+\midrule
+\textbf{Fixed-card average} & \(0.613\) & \(0.619\) & \(-0.005\) & \([-0.023,0.013]\) & \(0.5913\)\\
+Card 1 & \(0.619\) & \(0.616\) & \( 0.003\) & \([-0.026,0.036]\) & \(0.8779\)\\
+Card 2 & \(0.608\) & \(0.621\) & \(-0.013\) & \([-0.046,0.020]\) & \(0.4561\)\\
+Card 3 & \(0.606\) & \(0.324\) & \( 0.283\) & \([ 0.232,0.336]\) & \(0.0005\)\\
+Closing synthesis & \(0.538\) & \(0.517\) & \( 0.022\) & \([-0.025,0.072]\) & \(0.4150\)\\
+Whole response & \(0.745\) & \(0.677\) & \( 0.068\) & \([ 0.034,0.098]\) & \(0.0049\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Primary outcome for the two fixed cards}
+The mean gap for the first two sections is \(-0.005\), and five of 12 anchors have positive gaps. The interval spans zero. Evidence for additional change in the first two sections beyond same-draw rerun variation is inconclusive. The observed range of uncertainty includes small average changes in either direction.
+
+\subsection*{Direct change and closing synthesis}
+The newly drawn card's own section has lower swapped-draw similarity in all 12 anchors. For example, one anchor keeps Two of Swords and Judgement fixed and replaces Temperance with The Hanged Man. The same-draw cosine for its third-card section is 0.453, compared with 0.297 for the swap. These values average comparisons across the two seeds.
+
+The whole response also has lower similarity after the swap. It includes the third-card section, which is the part most clearly affected by the substitution. Scoring the closing synthesis alone gives a gap of 0.022, with an interval spanning zero. The evidence for a change in the synthesis is therefore less clear than for the directly changed section.
+
+\subsection*{Runtime check}
+One anchor included generations on either side of the runtime restart. Excluding that anchor as a descriptive check gives gaps of \(-0.008\) for the fixed cards, \(0.290\) for Card~3, \(0.025\) for the synthesis, and \(0.070\) for the whole response. The full-sample estimates above retain all 48 scheduled outputs.
+
+\clearpage
+\section{Discussion and conclusions}
+\subsection*{How the four questions fit together}
+Short phrases recur even among draws with no cards in common. Their reuse can coexist with a detectable association between shared cards and masked text similarity. Among held-out readings the similarity gap persists after deleting the phrases discovered in RQ1, and the matched deletion control shows that the gap responds differently to which words are removed. These results support the presence of both recurrent wording and card-related textual differences in the corpus.
+
+The controlled experiment gives a more specific answer about how a reading changes. Only the identity of Card~3 varies between the two draw prompts. Its own section responds clearly. The estimated average change in the first two sections is near zero against the repeated-generation baseline, and the summary outcome is uncertain. The full-reading difference should be read in light of the direct third-card difference. The distinction is relevant to an evaluation of input use because a model can respond to a new card locally while showing little detectable change in its descriptions of cards that remain fixed.
+
+\subsection*{Limitations}
+\begin{itemize}
+\setlength{\itemsep}{0.28em}
+\item \textbf{Corpus coverage.} RQ1--RQ3 study one English corpus from one recorded prompt. The overlap gap is a descriptive association on the chosen cosine scale. The relative contribution of shared cards among sources of variation remains unresolved.
+\item \textbf{Text measurements.} The literal phrase inventory and shingle threshold miss some paraphrases and reusable rhetorical structures. Broad masking can also suppress words used in their ordinary senses. Similarity scores measure textual resemblance in the chosen representation.
+\item \textbf{Controlled run.} RQ4 has 12 anchors, one quantized decoder, two seeds per anchor, and a prompt requiring separate card sections. That structure can encourage separate explanations. The fixed-card interval admits modest average effects, and only the third position was tested.
+\end{itemize}
+
+\subsection*{Follow-up study}
+A natural follow-up is to randomize the replaced position and compare a card-by-card prompt with one requiring an integrated interpretation. The fixed-card outcome can be evaluated under both formats using the same two-condition rerun baseline. This tests whether the observed localization of change depends on the prompt format.
+
+\subsection*{Individual contributions}
+% The authors can fill in these entries by changing the two macros in the preamble.
+\textbf{Yue Yu}\quad \contributionYue
+
+\textbf{Xiaowei Chen}\quad \contributionXiaowei
+
+\clearpage
+\section{Reproducing the results}
+The experiment scripts are in \code{followup/}. Run these commands from the project root with the pinned corpus, card file, and cached MiniLM assets in \code{data/}. RQ4 can be rescored using the saved generations, without loading the decoder weights or calling an external service.
+
+{\small
+\begin{verbatim}
+python -m pip install -r requirements.txt
+python -B followup/run_rq123.py --section all
+python -B followup/local_generate.py --score-only
+\end{verbatim}
+}
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}p{0.41\linewidth}Y@{}}
+\toprule
+\textbf{File under \code{followup/results/}} & \textbf{Contents}\\
+\midrule
+\code{split\_manifest.csv} & Original reading IDs, draw groups, and split membership.\\
+\code{rq1\_frozen\_phrases.csv}, \code{rq1.json} & Frozen phrase list and held-out recurrence summaries.\\
+\code{rq23\_pair\_scores.csv}, \code{rq23.json} & Per-pair similarity scores and corpus contrasts.\\
+\code{rq3\_deletions.csv} & Per-reading text and deletion counts.\\
+\code{rq4\_manifest.json}, \code{rq4\_readings.jsonl} & Requested cards, seeds, prompts, and raw generations.\\
+\code{rq4\_anchor\_scores.csv}, \code{rq4.json} & Per-anchor outcomes and controlled experiment summaries.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{AI attribution.} OpenAI Codex assisted with literature review, implementation, experiment execution, and report drafting. Qwen3.5-2B generated the controlled readings.
+
+\begingroup\small
+\begin{thebibliography}{10}
+\setlength{\itemsep}{0pt}
+\bibitem{forer} Forer, B. R. (1949). The fallacy of personal validation. \emph{Journal of Abnormal and Social Psychology}, 44(1), 118--123. \href{https://doi.org/10.1037/h0059240}{DOI}.
+\bibitem{agrawal} Agrawal, R., \& Srikant, R. (1994). Fast algorithms for mining association rules. \emph{VLDB}, 487--499. \href{https://www.vldb.org/conf/1994/P487.PDF}{Paper}.
+\bibitem{broder} Broder, A. Z. (1997). On the resemblance and containment of documents. \emph{SEQUENCES}, 21--29. \href{https://doi.org/10.1109/SEQUEN.1997.666900}{DOI}.
+\bibitem{sbert} Reimers, N., \& Gurevych, I. (2019). Sentence-BERT. \emph{EMNLP-IJCNLP}, 3982--3992. \href{https://aclanthology.org/D19-1410/}{Paper}.
+\bibitem{minilm} Sentence Transformers. \emph{all-MiniLM-L6-v2}. \href{https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2}{Model card}.
+\bibitem{dendory} Dendory. (2023). \emph{Tarot dataset and generation script}. \href{https://huggingface.co/datasets/Dendory/tarot}{Dataset}.
+\bibitem{tarotoo} Tarotoo. (2026). \emph{Tarot Card Meanings Dataset}, v2.0.0. \href{https://doi.org/10.5281/zenodo.21514483}{DOI}.
+\bibitem{qwen} Qwen Team. \emph{Qwen3.5-2B}. \href{https://huggingface.co/Qwen/Qwen3.5-2B}{Model card}.
+\bibitem{unsloth} Unsloth. \emph{Qwen3.5-2B-GGUF}. \href{https://huggingface.co/unsloth/Qwen3.5-2B-GGUF}{Quantized checkpoint}.
+\bibitem{llama} ggml.org. \emph{llama.cpp}, build b12977. \href{https://github.com/ggml-org/llama.cpp/releases/tag/b12977}{Release}.
+\end{thebibliography}
+\endgroup
+\end{document}

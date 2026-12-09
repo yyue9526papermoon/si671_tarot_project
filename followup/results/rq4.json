@@ -1,0 +1,685 @@
+{
+  "design": {
+    "n_anchors": 12,
+    "requested_readings": 48,
+    "model": "Qwen3.5-2B",
+    "quantization": "Q4_K_M GGUF",
+    "runtime": "llama.cpp 1.1.1-dev b12977 CPU x86-64",
+    "seed": 671,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_tokens": 260,
+    "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: {first}; Card 2: {second}; Card 3: {third}. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section.",
+    "model_sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+    "reasoning": "off",
+    "plan": [
+      {
+        "anchor": 1,
+        "condition": "A",
+        "seed_index": 1,
+        "seed": 808044316,
+        "cards": [
+          "Two of Swords",
+          "Judgement",
+          "Temperance"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Two of Swords; Card 2: Judgement; Card 3: Temperance. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 1,
+        "condition": "A",
+        "seed_index": 2,
+        "seed": 717137051,
+        "cards": [
+          "Two of Swords",
+          "Judgement",
+          "Temperance"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Two of Swords; Card 2: Judgement; Card 3: Temperance. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 1,
+        "condition": "B",
+        "seed_index": 1,
+        "seed": 808044316,
+        "cards": [
+          "Two of Swords",
+          "Judgement",
+          "The Hanged Man"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Two of Swords; Card 2: Judgement; Card 3: The Hanged Man. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 1,
+        "condition": "B",
+        "seed_index": 2,
+        "seed": 717137051,
+        "cards": [
+          "Two of Swords",
+          "Judgement",
+          "The Hanged Man"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Two of Swords; Card 2: Judgement; Card 3: The Hanged Man. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 2,
+        "condition": "A",
+        "seed_index": 1,
+        "seed": 38145434,
+        "cards": [
+          "Ace of Pentacles",
+          "The Hanged Man",
+          "Ace of Swords"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Ace of Pentacles; Card 2: The Hanged Man; Card 3: Ace of Swords. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 2,
+        "condition": "A",
+        "seed_index": 2,
+        "seed": 545614118,
+        "cards": [
+          "Ace of Pentacles",
+          "The Hanged Man",
+          "Ace of Swords"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Ace of Pentacles; Card 2: The Hanged Man; Card 3: Ace of Swords. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 2,
+        "condition": "B",
+        "seed_index": 1,
+        "seed": 38145434,
+        "cards": [
+          "Ace of Pentacles",
+          "The Hanged Man",
+          "Four of Pentacles"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Ace of Pentacles; Card 2: The Hanged Man; Card 3: Four of Pentacles. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 2,
+        "condition": "B",
+        "seed_index": 2,
+        "seed": 545614118,
+        "cards": [
+          "Ace of Pentacles",
+          "The Hanged Man",
+          "Four of Pentacles"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Ace of Pentacles; Card 2: The Hanged Man; Card 3: Four of Pentacles. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 3,
+        "condition": "A",
+        "seed_index": 1,
+        "seed": 561048748,
+        "cards": [
+          "The World",
+          "Ten of Pentacles",
+          "The Hanged Man"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: The World; Card 2: Ten of Pentacles; Card 3: The Hanged Man. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 3,
+        "condition": "A",
+        "seed_index": 2,
+        "seed": 392248029,
+        "cards": [
+          "The World",
+          "Ten of Pentacles",
+          "The Hanged Man"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: The World; Card 2: Ten of Pentacles; Card 3: The Hanged Man. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 3,
+        "condition": "B",
+        "seed_index": 1,
+        "seed": 561048748,
+        "cards": [
+          "The World",
+          "Ten of Pentacles",
+          "The Fool"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: The World; Card 2: Ten of Pentacles; Card 3: The Fool. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 3,
+        "condition": "B",
+        "seed_index": 2,
+        "seed": 392248029,
+        "cards": [
+          "The World",
+          "Ten of Pentacles",
+          "The Fool"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: The World; Card 2: Ten of Pentacles; Card 3: The Fool. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 4,
+        "condition": "A",
+        "seed_index": 1,
+        "seed": 1371571471,
+        "cards": [
+          "Nine of Pentacles",
+          "The Hierophant",
+          "Three of Wands"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Nine of Pentacles; Card 2: The Hierophant; Card 3: Three of Wands. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 4,
+        "condition": "A",
+        "seed_index": 2,
+        "seed": 718566090,
+        "cards": [
+          "Nine of Pentacles",
+          "The Hierophant",
+          "Three of Wands"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Nine of Pentacles; Card 2: The Hierophant; Card 3: Three of Wands. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 4,
+        "condition": "B",
+        "seed_index": 1,
+        "seed": 1371571471,
+        "cards": [
+          "Nine of Pentacles",
+          "The Hierophant",
+          "Four of Cups"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Nine of Pentacles; Card 2: The Hierophant; Card 3: Four of Cups. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 4,
+        "condition": "B",
+        "seed_index": 2,
+        "seed": 718566090,
+        "cards": [
+          "Nine of Pentacles",
+          "The Hierophant",
+          "Four of Cups"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Nine of Pentacles; Card 2: The Hierophant; Card 3: Four of Cups. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 5,
+        "condition": "A",
+        "seed_index": 1,
+        "seed": 660630464,
+        "cards": [
+          "Ace of Wands",
+          "Six of Pentacles",
+          "The World"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Ace of Wands; Card 2: Six of Pentacles; Card 3: The World. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 5,
+        "condition": "A",
+        "seed_index": 2,
+        "seed": 1858087028,
+        "cards": [
+          "Ace of Wands",
+          "Six of Pentacles",
+          "The World"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Ace of Wands; Card 2: Six of Pentacles; Card 3: The World. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 5,
+        "condition": "B",
+        "seed_index": 1,
+        "seed": 660630464,
+        "cards": [
+          "Ace of Wands",
+          "Six of Pentacles",
+          "The Hanged Man"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Ace of Wands; Card 2: Six of Pentacles; Card 3: The Hanged Man. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 5,
+        "condition": "B",
+        "seed_index": 2,
+        "seed": 1858087028,
+        "cards": [
+          "Ace of Wands",
+          "Six of Pentacles",
+          "The Hanged Man"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Ace of Wands; Card 2: Six of Pentacles; Card 3: The Hanged Man. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 6,
+        "condition": "A",
+        "seed_index": 1,
+        "seed": 95335871,
+        "cards": [
+          "The Tower",
+          "The Hermit",
+          "Seven of Swords"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: The Tower; Card 2: The Hermit; Card 3: Seven of Swords. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 6,
+        "condition": "A",
+        "seed_index": 2,
+        "seed": 1150972876,
+        "cards": [
+          "The Tower",
+          "The Hermit",
+          "Seven of Swords"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: The Tower; Card 2: The Hermit; Card 3: Seven of Swords. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 6,
+        "condition": "B",
+        "seed_index": 1,
+        "seed": 95335871,
+        "cards": [
+          "The Tower",
+          "The Hermit",
+          "King of Pentacles"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: The Tower; Card 2: The Hermit; Card 3: King of Pentacles. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 6,
+        "condition": "B",
+        "seed_index": 2,
+        "seed": 1150972876,
+        "cards": [
+          "The Tower",
+          "The Hermit",
+          "King of Pentacles"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: The Tower; Card 2: The Hermit; Card 3: King of Pentacles. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 7,
+        "condition": "A",
+        "seed_index": 1,
+        "seed": 1681946646,
+        "cards": [
+          "Death",
+          "The Empress",
+          "The Moon"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Death; Card 2: The Empress; Card 3: The Moon. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 7,
+        "condition": "A",
+        "seed_index": 2,
+        "seed": 1079797099,
+        "cards": [
+          "Death",
+          "The Empress",
+          "The Moon"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Death; Card 2: The Empress; Card 3: The Moon. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 7,
+        "condition": "B",
+        "seed_index": 1,
+        "seed": 1681946646,
+        "cards": [
+          "Death",
+          "The Empress",
+          "Page of Cups"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Death; Card 2: The Empress; Card 3: Page of Cups. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 7,
+        "condition": "B",
+        "seed_index": 2,
+        "seed": 1079797099,
+        "cards": [
+          "Death",
+          "The Empress",
+          "Page of Cups"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Death; Card 2: The Empress; Card 3: Page of Cups. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 8,
+        "condition": "A",
+        "seed_index": 1,
+        "seed": 813421848,
+        "cards": [
+          "Five of Swords",
+          "Three of Cups",
+          "The Chariot"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Five of Swords; Card 2: Three of Cups; Card 3: The Chariot. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 8,
+        "condition": "A",
+        "seed_index": 2,
+        "seed": 1481475008,
+        "cards": [
+          "Five of Swords",
+          "Three of Cups",
+          "The Chariot"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Five of Swords; Card 2: Three of Cups; Card 3: The Chariot. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 8,
+        "condition": "B",
+        "seed_index": 1,
+        "seed": 813421848,
+        "cards": [
+          "Five of Swords",
+          "Three of Cups",
+          "Queen of Wands"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Five of Swords; Card 2: Three of Cups; Card 3: Queen of Wands. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 8,
+        "condition": "B",
+        "seed_index": 2,
+        "seed": 1481475008,
+        "cards": [
+          "Five of Swords",
+          "Three of Cups",
+          "Queen of Wands"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Five of Swords; Card 2: Three of Cups; Card 3: Queen of Wands. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 9,
+        "condition": "A",
+        "seed_index": 1,
+        "seed": 1340917042,
+        "cards": [
+          "The Hierophant",
+          "Queen of Pentacles",
+          "Judgement"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: The Hierophant; Card 2: Queen of Pentacles; Card 3: Judgement. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 9,
+        "condition": "A",
+        "seed_index": 2,
+        "seed": 922933769,
+        "cards": [
+          "The Hierophant",
+          "Queen of Pentacles",
+          "Judgement"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: The Hierophant; Card 2: Queen of Pentacles; Card 3: Judgement. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 9,
+        "condition": "B",
+        "seed_index": 1,
+        "seed": 1340917042,
+        "cards": [
+          "The Hierophant",
+          "Queen of Pentacles",
+          "Eight of Swords"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: The Hierophant; Card 2: Queen of Pentacles; Card 3: Eight of Swords. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 9,
+        "condition": "B",
+        "seed_index": 2,
+        "seed": 922933769,
+        "cards": [
+          "The Hierophant",
+          "Queen of Pentacles",
+          "Eight of Swords"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: The Hierophant; Card 2: Queen of Pentacles; Card 3: Eight of Swords. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 10,
+        "condition": "A",
+        "seed_index": 1,
+        "seed": 1394789603,
+        "cards": [
+          "King of Wands",
+          "Page of Swords",
+          "Ten of Wands"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: King of Wands; Card 2: Page of Swords; Card 3: Ten of Wands. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 10,
+        "condition": "A",
+        "seed_index": 2,
+        "seed": 859986710,
+        "cards": [
+          "King of Wands",
+          "Page of Swords",
+          "Ten of Wands"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: King of Wands; Card 2: Page of Swords; Card 3: Ten of Wands. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 10,
+        "condition": "B",
+        "seed_index": 1,
+        "seed": 1394789603,
+        "cards": [
+          "King of Wands",
+          "Page of Swords",
+          "Queen of Cups"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: King of Wands; Card 2: Page of Swords; Card 3: Queen of Cups. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 10,
+        "condition": "B",
+        "seed_index": 2,
+        "seed": 859986710,
+        "cards": [
+          "King of Wands",
+          "Page of Swords",
+          "Queen of Cups"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: King of Wands; Card 2: Page of Swords; Card 3: Queen of Cups. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 11,
+        "condition": "A",
+        "seed_index": 1,
+        "seed": 2008152187,
+        "cards": [
+          "Ace of Wands",
+          "Queen of Cups",
+          "Death"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Ace of Wands; Card 2: Queen of Cups; Card 3: Death. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 11,
+        "condition": "A",
+        "seed_index": 2,
+        "seed": 1755154962,
+        "cards": [
+          "Ace of Wands",
+          "Queen of Cups",
+          "Death"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Ace of Wands; Card 2: Queen of Cups; Card 3: Death. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 11,
+        "condition": "B",
+        "seed_index": 1,
+        "seed": 2008152187,
+        "cards": [
+          "Ace of Wands",
+          "Queen of Cups",
+          "Three of Cups"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Ace of Wands; Card 2: Queen of Cups; Card 3: Three of Cups. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 11,
+        "condition": "B",
+        "seed_index": 2,
+        "seed": 1755154962,
+        "cards": [
+          "Ace of Wands",
+          "Queen of Cups",
+          "Three of Cups"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Ace of Wands; Card 2: Queen of Cups; Card 3: Three of Cups. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 12,
+        "condition": "A",
+        "seed_index": 1,
+        "seed": 962911659,
+        "cards": [
+          "Wheel of Fortune",
+          "Queen of Swords",
+          "Death"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Wheel of Fortune; Card 2: Queen of Swords; Card 3: Death. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 12,
+        "condition": "A",
+        "seed_index": 2,
+        "seed": 1794503159,
+        "cards": [
+          "Wheel of Fortune",
+          "Queen of Swords",
+          "Death"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Wheel of Fortune; Card 2: Queen of Swords; Card 3: Death. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 12,
+        "condition": "B",
+        "seed_index": 1,
+        "seed": 962911659,
+        "cards": [
+          "Wheel of Fortune",
+          "Queen of Swords",
+          "The Chariot"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Wheel of Fortune; Card 2: Queen of Swords; Card 3: The Chariot. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      },
+      {
+        "anchor": 12,
+        "condition": "B",
+        "seed_index": 2,
+        "seed": 1794503159,
+        "cards": [
+          "Wheel of Fortune",
+          "Queen of Swords",
+          "The Chariot"
+        ],
+        "prompt": "Write a concise English tarot reading for these upright cards, in order: Card 1: Wheel of Fortune; Card 2: Queen of Swords; Card 3: The Chariot. Provide the four sections card1, card2, card3, and overall. Use one or two sentences per section, at most 30 words in each section."
+      }
+    ],
+    "comparison": "Mean within-condition different-seed cosine minus mean cross-condition different-seed cosine",
+    "uncertainty": "10,000 anchor bootstrap draws and two-sided exact anchor-level sign flip; secondary sections exploratory",
+    "accepted_readings": 48
+  },
+  "primary_section": "unchanged",
+  "sections": [
+    {
+      "section": "unchanged",
+      "n_anchors": 12,
+      "same_mean": 0.6133140077193578,
+      "swap_mean": 0.6185079713662466,
+      "gap_mean": -0.005193963646888733,
+      "gap_median": -0.0050505101680755615,
+      "bootstrap_95": [
+        -0.02323556989431381,
+        0.01281018319229285
+      ],
+      "positive_anchors": 5,
+      "sign_flip_p_two_sided": 0.59130859375
+    },
+    {
+      "section": "card1",
+      "n_anchors": 12,
+      "same_mean": 0.6188226069013277,
+      "swap_mean": 0.6160504768292109,
+      "gap_mean": 0.002772130072116852,
+      "gap_median": -0.0004455447196960449,
+      "bootstrap_95": [
+        -0.026173418201506135,
+        0.0358280042807261
+      ],
+      "positive_anchors": 5,
+      "sign_flip_p_two_sided": 0.8779296875
+    },
+    {
+      "section": "card2",
+      "n_anchors": 12,
+      "same_mean": 0.607805406053861,
+      "swap_mean": 0.6209654609362284,
+      "gap_mean": -0.013160054882367453,
+      "gap_median": -0.008241206407546997,
+      "bootstrap_95": [
+        -0.0457707092165947,
+        0.019557735075553254
+      ],
+      "positive_anchors": 6,
+      "sign_flip_p_two_sided": 0.4560546875
+    },
+    {
+      "section": "card3",
+      "n_anchors": 12,
+      "same_mean": 0.6062047556042671,
+      "swap_mean": 0.32364381353060406,
+      "gap_mean": 0.28256094207366306,
+      "gap_median": 0.28385163843631744,
+      "bootstrap_95": [
+        0.23199005195250114,
+        0.3356719955181082
+      ],
+      "positive_anchors": 12,
+      "sign_flip_p_two_sided": 0.00048828125
+    },
+    {
+      "section": "overall",
+      "n_anchors": 12,
+      "same_mean": 0.538470116754373,
+      "swap_mean": 0.516565814614296,
+      "gap_mean": 0.021904302140076954,
+      "gap_median": -0.013091444969177246,
+      "bootstrap_95": [
+        -0.025041672711571056,
+        0.07198878998557727
+      ],
+      "positive_anchors": 5,
+      "sign_flip_p_two_sided": 0.4150390625
+    },
+    {
+      "section": "whole",
+      "n_anchors": 12,
+      "same_mean": 0.7445017000039419,
+      "swap_mean": 0.6767507493495941,
+      "gap_mean": 0.06775095065434773,
+      "gap_median": 0.0705576241016388,
+      "bootstrap_95": [
+        0.03357311338186264,
+        0.0977623738348484
+      ],
+      "positive_anchors": 11,
+      "sign_flip_p_two_sided": 0.0048828125
+    }
+  ],
+  "elapsed_seconds": 315.8760000001057
+}

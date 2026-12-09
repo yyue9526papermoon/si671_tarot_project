@@ -1,0 +1,73 @@
+anchor,section,card1,card2,original_card3,replacement_card3,same,swap,gap
+1,card1,Two of Swords,Judgement,Temperance,The Hanged Man,0.6494801640510559,0.5176647901535034,0.1318153738975525
+1,card2,Two of Swords,Judgement,Temperance,The Hanged Man,0.6348956227302551,0.6587966680526733,-0.023901045322418213
+1,card3,Two of Swords,Judgement,Temperance,The Hanged Man,0.45299825072288513,0.29739564657211304,0.1556026041507721
+1,overall,Two of Swords,Judgement,Temperance,The Hanged Man,0.3694324493408203,0.4650774300098419,-0.0956449806690216
+1,whole,Two of Swords,Judgement,Temperance,The Hanged Man,0.7477262616157532,0.7160016298294067,0.031724631786346436
+1,unchanged,Two of Swords,Judgement,Temperance,The Hanged Man,0.6421878933906555,0.5882307291030884,0.05395716428756714
+2,card1,Ace of Pentacles,The Hanged Man,Ace of Swords,Four of Pentacles,0.4850988984107971,0.4471120834350586,0.037986814975738525
+2,card2,Ace of Pentacles,The Hanged Man,Ace of Swords,Four of Pentacles,0.5416594743728638,0.5990016460418701,-0.05734217166900635
+2,card3,Ace of Pentacles,The Hanged Man,Ace of Swords,Four of Pentacles,0.7470721006393433,0.355369508266449,0.3917025923728943
+2,overall,Ace of Pentacles,The Hanged Man,Ace of Swords,Four of Pentacles,0.45910167694091797,0.4743898808956146,-0.015288203954696655
+2,whole,Ace of Pentacles,The Hanged Man,Ace of Swords,Four of Pentacles,0.6953420639038086,0.5707235336303711,0.1246185302734375
+2,unchanged,Ace of Pentacles,The Hanged Man,Ace of Swords,Four of Pentacles,0.5133792161941528,0.5230568647384644,-0.009677648544311523
+3,card1,The World,Ten of Pentacles,The Hanged Man,The Fool,0.6691455841064453,0.6417209506034851,0.027424633502960205
+3,card2,The World,Ten of Pentacles,The Hanged Man,The Fool,0.5256086587905884,0.6257901191711426,-0.1001814603805542
+3,card3,The World,Ten of Pentacles,The Hanged Man,The Fool,0.6561373472213745,0.35838156938552856,0.29775577783584595
+3,overall,The World,Ten of Pentacles,The Hanged Man,The Fool,0.4605977535247803,0.486994206905365,-0.026396453380584717
+3,whole,The World,Ten of Pentacles,The Hanged Man,The Fool,0.8178836107254028,0.7408114671707153,0.0770721435546875
+3,unchanged,The World,Ten of Pentacles,The Hanged Man,The Fool,0.5973771214485168,0.6337555646896362,-0.036378443241119385
+4,card1,Nine of Pentacles,The Hierophant,Three of Wands,Four of Cups,0.4761210083961487,0.5019273161888123,-0.025806307792663574
+4,card2,Nine of Pentacles,The Hierophant,Three of Wands,Four of Cups,0.6986968517303467,0.6314535140991211,0.06724333763122559
+4,card3,Nine of Pentacles,The Hierophant,Three of Wands,Four of Cups,0.5957283973693848,0.4411938488483429,0.15453454852104187
+4,overall,Nine of Pentacles,The Hierophant,Three of Wands,Four of Cups,0.6371791362762451,0.5791969299316406,0.05798220634460449
+4,whole,Nine of Pentacles,The Hierophant,Three of Wands,Four of Cups,0.7284348607063293,0.6131123304367065,0.1153225302696228
+4,unchanged,Nine of Pentacles,The Hierophant,Three of Wands,Four of Cups,0.5874089002609253,0.5666904449462891,0.02071845531463623
+5,card1,Ace of Wands,Six of Pentacles,The World,The Hanged Man,0.8028454780578613,0.7809306979179382,0.021914780139923096
+5,card2,Ace of Wands,Six of Pentacles,The World,The Hanged Man,0.5600477457046509,0.6460509300231934,-0.08600318431854248
+5,card3,Ace of Wands,Six of Pentacles,The World,The Hanged Man,0.6447558403015137,0.3658125400543213,0.2789433002471924
+5,overall,Ace of Wands,Six of Pentacles,The World,The Hanged Man,0.697318434715271,0.4966684579849243,0.20064997673034668
+5,whole,Ace of Wands,Six of Pentacles,The World,The Hanged Man,0.790191650390625,0.7261485457420349,0.06404310464859009
+5,unchanged,Ace of Wands,Six of Pentacles,The World,The Hanged Man,0.6814466118812561,0.7134908437728882,-0.03204423189163208
+6,card1,The Tower,The Hermit,Seven of Swords,King of Pentacles,0.46666857600212097,0.517177402973175,-0.05050882697105408
+6,card2,The Tower,The Hermit,Seven of Swords,King of Pentacles,0.6125565767288208,0.6939842700958252,-0.0814276933670044
+6,card3,The Tower,The Hermit,Seven of Swords,King of Pentacles,0.5214289426803589,0.18863901495933533,0.33278992772102356
+6,overall,The Tower,The Hermit,Seven of Swords,King of Pentacles,0.414041668176651,0.5220472812652588,-0.10800561308860779
+6,whole,The Tower,The Hermit,Seven of Swords,King of Pentacles,0.6717272996902466,0.7449861764907837,-0.07325887680053711
+6,unchanged,The Tower,The Hermit,Seven of Swords,King of Pentacles,0.5396125912666321,0.6055808067321777,-0.06596821546554565
+7,card1,Death,The Empress,The Moon,Page of Cups,0.7203513383865356,0.7203513383865356,0.0
+7,card2,Death,The Empress,The Moon,Page of Cups,0.6577054262161255,0.606540858745575,0.05116456747055054
+7,card3,Death,The Empress,The Moon,Page of Cups,0.5477380752563477,0.34934332966804504,0.1983947455883026
+7,overall,Death,The Empress,The Moon,Page of Cups,0.5168355703353882,0.5303953886032104,-0.013559818267822266
+7,whole,Death,The Empress,The Moon,Page of Cups,0.7152161598205566,0.6673209071159363,0.04789525270462036
+7,unchanged,Death,The Empress,The Moon,Page of Cups,0.6890283823013306,0.6634460687637329,0.025582313537597656
+8,card1,Five of Swords,Three of Cups,The Chariot,Queen of Wands,0.447806715965271,0.49208134412765503,-0.04427462816238403
+8,card2,Five of Swords,Three of Cups,The Chariot,Queen of Wands,0.5686829090118408,0.5385635495185852,0.030119359493255615
+8,card3,Five of Swords,Three of Cups,The Chariot,Queen of Wands,0.5193859338760376,0.31406405568122864,0.20532187819480896
+8,overall,Five of Swords,Three of Cups,The Chariot,Queen of Wands,0.5257440209388733,0.5430821180343628,-0.017338097095489502
+8,whole,Five of Swords,Three of Cups,The Chariot,Queen of Wands,0.7605490684509277,0.7216509580612183,0.03889811038970947
+8,unchanged,Five of Swords,Three of Cups,The Chariot,Queen of Wands,0.5082448124885559,0.5153224468231201,-0.007077634334564209
+9,card1,The Hierophant,Queen of Pentacles,Judgement,Eight of Swords,0.6551215052604675,0.7083510160446167,-0.05322951078414917
+9,card2,The Hierophant,Queen of Pentacles,Judgement,Eight of Swords,0.5643340349197388,0.5171511769294739,0.04718285799026489
+9,card3,The Hierophant,Queen of Pentacles,Judgement,Eight of Swords,0.6094523668289185,0.3557448983192444,0.2537074685096741
+9,overall,The Hierophant,Queen of Pentacles,Judgement,Eight of Swords,0.6021157503128052,0.5141664743423462,0.08794927597045898
+9,whole,The Hierophant,Queen of Pentacles,Judgement,Eight of Swords,0.7161340713500977,0.6868288516998291,0.029305219650268555
+9,unchanged,The Hierophant,Queen of Pentacles,Judgement,Eight of Swords,0.6097277402877808,0.6127511262893677,-0.003023386001586914
+10,card1,King of Wands,Page of Swords,Ten of Wands,Queen of Cups,0.7001346945762634,0.6435701847076416,0.056564509868621826
+10,card2,King of Wands,Page of Swords,Ten of Wands,Queen of Cups,0.5796610713005066,0.6301942467689514,-0.050533175468444824
+10,card3,King of Wands,Page of Swords,Ten of Wands,Queen of Cups,0.5555905103683472,0.26683053374290466,0.2887599766254425
+10,overall,King of Wands,Page of Swords,Ten of Wands,Queen of Cups,0.6247808933258057,0.5217143297195435,0.10306656360626221
+10,whole,King of Wands,Page of Swords,Ten of Wands,Queen of Cups,0.7345297336578369,0.5973673462867737,0.13716238737106323
+10,unchanged,King of Wands,Page of Swords,Ten of Wands,Queen of Cups,0.639897882938385,0.6368821859359741,0.0030156970024108887
+11,card1,Ace of Wands,Queen of Cups,Death,Three of Cups,0.6765451431274414,0.7442753314971924,-0.06773018836975098
+11,card2,Ace of Wands,Queen of Cups,Death,Three of Cups,0.6555866003036499,0.6481679677963257,0.007418632507324219
+11,card3,Ace of Wands,Queen of Cups,Death,Three of Cups,0.7228245735168457,0.26802828907966614,0.45479628443717957
+11,overall,Ace of Wands,Queen of Cups,Death,Three of Cups,0.6056241989135742,0.5035643577575684,0.10205984115600586
+11,whole,Ace of Wands,Queen of Cups,Death,Three of Cups,0.7603310346603394,0.6363673806190491,0.12396365404129028
+11,unchanged,Ace of Wands,Queen of Cups,Death,Three of Cups,0.6660658717155457,0.696221649646759,-0.03015577793121338
+12,card1,Wheel of Fortune,Queen of Swords,Death,The Chariot,0.6765521764755249,0.677443265914917,-0.0008910894393920898
+12,card2,Wheel of Fortune,Queen of Swords,Death,The Chariot,0.6942299008369446,0.6558905839920044,0.038339316844940186
+12,card3,Wheel of Fortune,Queen of Swords,Death,The Chariot,0.7013447284698486,0.3229225277900696,0.37842220067977905
+12,overall,Wheel of Fortune,Queen of Swords,Death,The Chariot,0.5488698482513428,0.561492919921875,-0.012623071670532227
+12,whole,Wheel of Fortune,Queen of Swords,Death,The Chariot,0.7959545850753784,0.6996898651123047,0.09626471996307373
+12,unchanged,Wheel of Fortune,Queen of Swords,Death,The Chariot,0.6853910684585571,0.6666669249534607,0.018724143505096436
